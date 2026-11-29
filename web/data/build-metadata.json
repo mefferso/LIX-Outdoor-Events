@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T14:00:16-06:00",
-  "event_count": 10,
+  "generated_at": "2026-11-29T01:25:34-06:00",
+  "event_count": 9,
   "manual_event_count": 0,
-  "automated_event_count": 10,
-  "automated_candidate_count": 10,
-  "collection_window_start": "2026-11-28",
-  "collection_window_end": "2026-12-05",
+  "automated_event_count": 9,
+  "automated_candidate_count": 12,
+  "collection_window_start": "2026-11-29",
+  "collection_window_end": "2026-12-06",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -13,19 +13,19 @@
     {
       "key": "neworleans",
       "name": "NewOrleans.com",
-      "success": false,
-      "health": "failed",
-      "detail_links": 0,
-      "discovered": 0,
-      "accepted": 0,
-      "error": "fetch failed for https://www.neworleans.com/events/: HTTP Error 403: Forbidden"
+      "success": true,
+      "health": "healthy",
+      "detail_links": 30,
+      "discovered": 60,
+      "accepted": 4,
+      "error": null
     },
     {
       "key": "visitbatonrouge",
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 216,
+      "detail_links": 206,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -33,20 +33,20 @@
     {
       "key": "northshore",
       "name": "Louisiana Northshore",
-      "success": false,
-      "health": "failed",
-      "detail_links": 233,
-      "discovered": 0,
-      "accepted": 0,
-      "error": "source returned zero events"
+      "success": true,
+      "health": "healthy",
+      "detail_links": 20,
+      "discovered": 18,
+      "accepted": 2,
+      "error": null
     },
     {
       "key": "houma",
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 16,
-      "discovered": 15,
+      "detail_links": 15,
+      "discovered": 14,
       "accepted": 0,
       "error": null
     },
@@ -93,12 +93,12 @@
     {
       "key": "lsu_football",
       "name": "LSU Athletics",
-      "success": false,
-      "health": "failed",
+      "success": true,
+      "health": "healthy",
       "detail_links": 0,
-      "discovered": 0,
+      "discovered": 11,
       "accepted": 0,
-      "error": "source returned zero events"
+      "error": null
     },
     {
       "key": "mardigras_neworleans",
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3201,
-      "discovered": 19,
-      "accepted": 2,
+      "detail_links": 3202,
+      "discovered": 18,
+      "accepted": 3,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 157,
+      "detail_links": 149,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -143,18 +143,18 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": false,
-      "health": "failed",
-      "detail_links": 0,
-      "discovered": 0,
-      "accepted": 0,
-      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 401: Unauthorized"
+      "success": true,
+      "health": "healthy",
+      "detail_links": 48,
+      "discovered": 48,
+      "accepted": 1,
+      "error": null
     }
   ],
   "source_health": {
-    "healthy": 10,
+    "healthy": 14,
     "degraded": 0,
-    "failed": 4,
+    "failed": 0,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
