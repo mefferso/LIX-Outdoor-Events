@@ -274,32 +274,5 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Sun Herald Events",
     "source_url": "https://www.sunherald.com/events/#/details/discover-christmas-parade/20468818/2026-12-06T00"
-  },
-  {
-    "id": "merry-madisonville-parade-and-celebration-2026-12-06-66bc8ac",
-    "name": "Merry Madisonville Parade and Celebration",
-    "dates": [
-      "2026-12-06"
-    ],
-    "start": "2026-12-06T00:00:00-06:00",
-    "end": "2026-12-06T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 30.40128,
-    "longitude": -90.158063,
-    "venue": "Madisonville Park & Playground",
-    "address": "1007 Pine St., Madisonville, LA 70447",
-    "city": "Madisonville",
-    "state": "LA",
-    "parish_county": "St. Tammany Parish",
-    "idss_area": "Northshore",
-    "category": "race_parade",
-    "outdoor_status": "partial",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.72,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/merry-madisonville-parade-and-celebration/9560/"
   }
 ]
