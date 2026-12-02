@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T20:00:17-06:00",
-  "event_count": 7,
+  "generated_at": "2026-12-01T20:25:18-06:00",
+  "event_count": 10,
   "manual_event_count": 0,
-  "automated_event_count": 7,
-  "automated_candidate_count": 10,
-  "collection_window_start": "2026-11-30",
-  "collection_window_end": "2026-12-07",
+  "automated_event_count": 10,
+  "automated_candidate_count": 13,
+  "collection_window_start": "2026-12-01",
+  "collection_window_end": "2026-12-08",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 32,
       "discovered": 62,
-      "accepted": 4,
+      "accepted": 6,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 232,
+      "detail_links": 233,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 31,
-      "discovered": 28,
-      "accepted": 1,
+      "detail_links": 17,
+      "discovered": 17,
+      "accepted": 2,
       "error": null
     },
     {
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3201,
-      "discovered": 19,
-      "accepted": 3,
+      "detail_links": 3206,
+      "discovered": 18,
+      "accepted": 2,
       "error": null
     },
     {
@@ -144,16 +144,16 @@
       "key": "sunherald_events",
       "name": "Sun Herald Events",
       "success": true,
-      "health": "degraded",
+      "health": "healthy",
       "detail_links": 51,
-      "discovered": 0,
-      "accepted": 0,
+      "discovered": 51,
+      "accepted": 1,
       "error": null
     }
   ],
   "source_health": {
-    "healthy": 13,
-    "degraded": 1,
+    "healthy": 14,
+    "degraded": 0,
     "failed": 0,
     "total": 14
   },
