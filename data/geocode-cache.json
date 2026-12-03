@@ -478,5 +478,10 @@
   },
   "bay st. louis library 312 us-90 bay st. louis, mississippi 39520": null,
   "la pointe-krebs museum 4602 fort street pascagoula, mississippi 39567": null,
-  "downtown gulfport 1621 23rd ave gulfport, mississippi 39501": null
+  "downtown gulfport 1621 23rd ave gulfport, mississippi 39501": null,
+  "346 civic center blvd, 70360": {
+    "latitude": 29.5783763,
+    "longitude": -90.7267909,
+    "display_name": "346, Civic Center Boulevard, Houma, Terrebonne Parish, Louisiana, 70360, United States"
+  }
 }
