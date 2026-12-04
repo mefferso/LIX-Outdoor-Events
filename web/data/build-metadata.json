@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T01:16:32-06:00",
-  "event_count": 10,
+  "generated_at": "2026-12-04T01:55:33-06:00",
+  "event_count": 12,
   "manual_event_count": 0,
-  "automated_event_count": 10,
-  "automated_candidate_count": 14,
-  "collection_window_start": "2026-12-03",
-  "collection_window_end": "2026-12-10",
+  "automated_event_count": 12,
+  "automated_candidate_count": 17,
+  "collection_window_start": "2026-12-04",
+  "collection_window_end": "2026-12-11",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 32,
       "discovered": 62,
-      "accepted": 6,
+      "accepted": 8,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 223,
+      "detail_links": 221,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 20,
-      "discovered": 18,
+      "detail_links": 16,
+      "discovered": 16,
       "accepted": 2,
       "error": null
     },
@@ -117,7 +117,7 @@
       "health": "healthy",
       "detail_links": 3205,
       "discovered": 19,
-      "accepted": 4,
+      "accepted": 5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 159,
+      "detail_links": 154,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -143,18 +143,18 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": true,
-      "health": "healthy",
-      "detail_links": 52,
-      "discovered": 52,
+      "success": false,
+      "health": "failed",
+      "detail_links": 0,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 401: Unauthorized"
     }
   ],
   "source_health": {
-    "healthy": 14,
+    "healthy": 13,
     "degraded": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."

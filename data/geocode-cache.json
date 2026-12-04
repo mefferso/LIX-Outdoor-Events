@@ -483,5 +483,15 @@
     "latitude": 29.5783763,
     "longitude": -90.7267909,
     "display_name": "346, Civic Center Boulevard, Houma, Terrebonne Parish, Louisiana, 70360, United States"
+  },
+  "209 s hollywood rd, houma, la 70360": {
+    "latitude": 29.5924542,
+    "longitude": -90.7625977,
+    "display_name": "South Hollywood Road, Houma, Terrebonne Parish, Louisiana, 70360, United States"
+  },
+  "1600 government street ocean springs, mississippi 39564": {
+    "latitude": 30.4130495,
+    "longitude": -88.8205627,
+    "display_name": "Mary O'Keefe Cultural Arts Center, 1600, Government Street, Ocean Springs, Jackson County, Mississippi, 39564, United States"
   }
 }
