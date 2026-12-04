@@ -358,6 +358,33 @@
     "source_url": "https://downtownbatonrouge.org/discover-downtown/events/reindeer-run-5k-1-mile-fun-run"
   },
   {
+    "id": "discover-christmas-parade-2026-12-06-679d53c",
+    "name": "Discover Christmas Parade",
+    "dates": [
+      "2026-12-06"
+    ],
+    "start": "2026-12-06T00:00:00-06:00",
+    "end": null,
+    "all_day": true,
+    "latitude": 30.41131,
+    "longitude": -88.82781,
+    "venue": "Location not listed",
+    "address": "Ocean Springs, MS",
+    "city": "Ocean Springs",
+    "state": "MS",
+    "parish_county": "",
+    "idss_area": "Mississippi Coast",
+    "category": "race_parade",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.96,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Sun Herald Events",
+    "source_url": "https://www.sunherald.com/events/#/details/discover-christmas-parade/20468818/2026-12-06T00"
+  },
+  {
     "id": "merry-madisonville-parade-and-celebration-2026-12-06-66bc8ac",
     "name": "Merry Madisonville Parade and Celebration",
     "dates": [
@@ -383,5 +410,32 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Louisiana Northshore",
     "source_url": "https://www.visitthenorthshore.com/event/merry-madisonville-parade-and-celebration/9560/"
+  },
+  {
+    "id": "roots-and-revelry-2026-12-11-52ad257",
+    "name": "Roots and Revelry",
+    "dates": [
+      "2026-12-11"
+    ],
+    "start": "2026-12-11T17:00:00-06:00",
+    "end": "2026-12-11T20:00:00-06:00",
+    "all_day": false,
+    "latitude": 30.36858,
+    "longitude": -89.085269,
+    "venue": "st. peter's by-the-sea episcopal church",
+    "address": "1909 15TH STREET, Gulfport, MS 39507",
+    "city": "Gulfport",
+    "state": "MS",
+    "parish_county": "Harrison County",
+    "idss_area": "Mississippi Coast",
+    "category": "festival",
+    "outdoor_status": "partial",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.96,
+    "outdoor_confidence": 0.72,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Sun Herald Events",
+    "source_url": "https://www.sunherald.com/events/#/details/roots-and-revelry/20512308/2026-12-11T17"
   }
 ]
