@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:29:46-06:00",
+  "generated_at": "2026-12-06T14:29:27-06:00",
   "event_count": 6,
   "manual_event_count": 0,
   "automated_event_count": 6,
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 208,
+      "detail_links": 215,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -96,7 +96,7 @@
       "success": true,
       "health": "healthy",
       "detail_links": 0,
-      "discovered": 11,
+      "discovered": 10,
       "accepted": 0,
       "error": null
     },
@@ -115,8 +115,8 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3206,
-      "discovered": 18,
+      "detail_links": 3205,
+      "discovered": 19,
       "accepted": 1,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 131,
+      "detail_links": 133,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 49,
-      "discovered": 49,
+      "detail_links": 50,
+      "discovered": 50,
       "accepted": 2,
       "error": null
     }
