@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T14:28:12-06:00",
-  "event_count": 12,
+  "generated_at": "2026-12-06T01:29:46-06:00",
+  "event_count": 6,
   "manual_event_count": 0,
-  "automated_event_count": 12,
-  "automated_candidate_count": 16,
-  "collection_window_start": "2026-12-05",
-  "collection_window_end": "2026-12-12",
+  "automated_event_count": 6,
+  "automated_candidate_count": 7,
+  "collection_window_start": "2026-12-06",
+  "collection_window_end": "2026-12-13",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -16,8 +16,8 @@
       "success": true,
       "health": "healthy",
       "detail_links": 32,
-      "discovered": 62,
-      "accepted": 6,
+      "discovered": 61,
+      "accepted": 2,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 226,
+      "detail_links": 208,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -37,7 +37,7 @@
       "health": "healthy",
       "detail_links": 16,
       "discovered": 16,
-      "accepted": 2,
+      "accepted": 0,
       "error": null
     },
     {
@@ -45,8 +45,8 @@
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 13,
-      "discovered": 12,
+      "detail_links": 12,
+      "discovered": 11,
       "accepted": 0,
       "error": null
     },
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3205,
-      "discovered": 19,
-      "accepted": 4,
+      "detail_links": 3206,
+      "discovered": 18,
+      "accepted": 1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 148,
+      "detail_links": 131,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 50,
-      "discovered": 50,
+      "detail_links": 49,
+      "discovered": 49,
       "accepted": 2,
       "error": null
     }
