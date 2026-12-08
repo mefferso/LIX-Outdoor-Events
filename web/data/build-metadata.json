@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T19:58:45-06:00",
-  "event_count": 3,
+  "generated_at": "2026-12-08T12:22:47-06:00",
+  "event_count": 6,
   "manual_event_count": 0,
-  "automated_event_count": 3,
-  "automated_candidate_count": 4,
-  "collection_window_start": "2026-12-07",
-  "collection_window_end": "2026-12-14",
+  "automated_event_count": 6,
+  "automated_candidate_count": 8,
+  "collection_window_start": "2026-12-08",
+  "collection_window_end": "2026-12-15",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -15,9 +15,9 @@
       "name": "NewOrleans.com",
       "success": true,
       "health": "healthy",
-      "detail_links": 30,
-      "discovered": 59,
-      "accepted": 2,
+      "detail_links": 29,
+      "discovered": 58,
+      "accepted": 4,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 205,
+      "detail_links": 208,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 18,
-      "discovered": 17,
+      "detail_links": 20,
+      "discovered": 18,
       "accepted": 0,
       "error": null
     },
@@ -93,12 +93,12 @@
     {
       "key": "lsu_football",
       "name": "LSU Athletics",
-      "success": true,
-      "health": "healthy",
+      "success": false,
+      "health": "failed",
       "detail_links": 0,
-      "discovered": 10,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "source returned zero events"
     },
     {
       "key": "mardigras_neworleans",
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3201,
-      "discovered": 20,
-      "accepted": 0,
+      "detail_links": 3206,
+      "discovered": 18,
+      "accepted": 1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 124,
+      "detail_links": 138,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -144,17 +144,17 @@
       "key": "sunherald_events",
       "name": "Sun Herald Events",
       "success": true,
-      "health": "degraded",
+      "health": "healthy",
       "detail_links": 51,
-      "discovered": 0,
-      "accepted": 0,
+      "discovered": 51,
+      "accepted": 1,
       "error": null
     }
   ],
   "source_health": {
     "healthy": 13,
-    "degraded": 1,
-    "failed": 0,
+    "degraded": 0,
+    "failed": 1,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
