@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T02:07:16-06:00",
-  "event_count": 5,
+  "generated_at": "2026-12-07T19:58:45-06:00",
+  "event_count": 3,
   "manual_event_count": 0,
-  "automated_event_count": 5,
-  "automated_candidate_count": 6,
+  "automated_event_count": 3,
+  "automated_candidate_count": 4,
   "collection_window_start": "2026-12-07",
   "collection_window_end": "2026-12-14",
   "timezone": "America/Chicago",
@@ -15,7 +15,7 @@
       "name": "NewOrleans.com",
       "success": true,
       "health": "healthy",
-      "detail_links": 31,
+      "detail_links": 30,
       "discovered": 59,
       "accepted": 2,
       "error": null
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 198,
+      "detail_links": 205,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 19,
-      "discovered": 18,
+      "detail_links": 18,
+      "discovered": 17,
       "accepted": 0,
       "error": null
     },
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3206,
-      "discovered": 18,
-      "accepted": 1,
+      "detail_links": 3201,
+      "discovered": 20,
+      "accepted": 0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 122,
+      "detail_links": 124,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -144,16 +144,16 @@
       "key": "sunherald_events",
       "name": "Sun Herald Events",
       "success": true,
-      "health": "healthy",
+      "health": "degraded",
       "detail_links": 51,
-      "discovered": 51,
-      "accepted": 1,
+      "discovered": 0,
+      "accepted": 0,
       "error": null
     }
   ],
   "source_health": {
-    "healthy": 14,
-    "degraded": 0,
+    "healthy": 13,
+    "degraded": 1,
     "failed": 0,
     "total": 14
   },
