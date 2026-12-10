@@ -114,13 +114,13 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "hannah-kreiger-benson-2026-12-09-bc2492f",
-    "name": "Hannah Kreiger-Benson",
+    "id": "talkin-jazz-in-concert-with-fred-kasten-2026-12-10-4abafc3",
+    "name": "Talkin’ Jazz: In Concert with Fred Kasten",
     "dates": [
-      "2026-12-09"
+      "2026-12-10"
     ],
-    "start": "2026-12-09T00:00:00-06:00",
-    "end": "2026-12-09T00:00:00-06:00",
+    "start": "2026-12-10T00:00:00-06:00",
+    "end": "2026-12-10T00:00:00-06:00",
     "all_day": true,
     "latitude": 29.956142,
     "longitude": -90.073393,
@@ -130,7 +130,7 @@
     "state": "",
     "parish_county": "Orleans Parish",
     "idss_area": "New Orleans Metro",
-    "category": "other",
+    "category": "festival",
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "major",
@@ -138,7 +138,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/hannah-kreiger-benson/209366/"
+    "source_url": "https://www.neworleans.com/event/talkin%e2%80%99-jazz%3a-in-concert-with-fred-kasten/209373/"
   },
   {
     "id": "roots-and-revelry-2026-12-11-52ad257",
