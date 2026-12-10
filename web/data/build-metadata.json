@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T05:19:35-06:00",
-  "event_count": 7,
+  "generated_at": "2026-12-09T20:59:24-06:00",
+  "event_count": 8,
   "manual_event_count": 0,
-  "automated_event_count": 7,
-  "automated_candidate_count": 9,
+  "automated_event_count": 8,
+  "automated_candidate_count": 10,
   "collection_window_start": "2026-12-09",
   "collection_window_end": "2026-12-16",
   "timezone": "America/Chicago",
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 194,
+      "detail_links": 201,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 18,
+      "detail_links": 17,
       "discovered": 17,
-      "accepted": 0,
+      "accepted": 1,
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3205,
+      "detail_links": 43,
       "discovered": 19,
       "accepted": 1,
       "error": null
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 136,
+      "detail_links": 139,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 51,
-      "discovered": 51,
+      "detail_links": 52,
+      "discovered": 52,
       "accepted": 2,
       "error": null
     }

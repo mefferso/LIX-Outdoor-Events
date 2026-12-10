@@ -168,6 +168,33 @@
     "source_url": "https://www.sunherald.com/events/#/details/roots-and-revelry/20512308/2026-12-11T17"
   },
   {
+    "id": "christmas-past-festival-2026-12-12-14bc407",
+    "name": "Christmas Past Festival",
+    "dates": [
+      "2026-12-12"
+    ],
+    "start": "2026-12-12T00:00:00-06:00",
+    "end": "2026-12-12T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 30.358231,
+    "longitude": -90.065748,
+    "venue": "Mandeville Lakefront",
+    "address": "Mandeville, LA 70448",
+    "city": "Mandeville",
+    "state": "LA",
+    "parish_county": "St. Tammany Parish",
+    "idss_area": "Northshore",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Louisiana Northshore",
+    "source_url": "https://www.visitthenorthshore.com/event/christmas-past-festival/11438/"
+  },
+  {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-12-25e8c24",
     "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
     "dates": [
