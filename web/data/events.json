@@ -57,11 +57,9 @@
     "source_url": "https://www.neworleans.com/event/celebration-in-the-oaks/3721/"
   },
   {
-    "id": "find-your-holiday-memories-2026-12-08-c03b032",
+    "id": "find-your-holiday-memories-2026-12-10-9da29d6",
     "name": "Find your holiday memories",
     "dates": [
-      "2026-12-08",
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -90,10 +88,12 @@
       "2027-01-04",
       "2027-01-05",
       "2027-01-06",
-      "2027-01-07"
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09"
     ],
-    "start": "2026-12-08T00:00:00-06:00",
-    "end": "2027-12-08T00:00:00-06:00",
+    "start": "2026-12-10T00:00:00-06:00",
+    "end": "2027-12-10T00:00:00-06:00",
     "all_day": true,
     "latitude": 30.400763,
     "longitude": -88.889382,
@@ -114,13 +114,13 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "talkin-jazz-in-concert-with-fred-kasten-2026-12-10-4abafc3",
-    "name": "Talkin’ Jazz: In Concert with Fred Kasten",
+    "id": "saskia-walker-trio-2026-12-11-1ad5cf1",
+    "name": "Saskia Walker Trio",
     "dates": [
-      "2026-12-10"
+      "2026-12-11"
     ],
-    "start": "2026-12-10T00:00:00-06:00",
-    "end": "2026-12-10T00:00:00-06:00",
+    "start": "2026-12-11T00:00:00-06:00",
+    "end": "2026-12-11T00:00:00-06:00",
     "all_day": true,
     "latitude": 29.956142,
     "longitude": -90.073393,
@@ -130,7 +130,7 @@
     "state": "",
     "parish_county": "Orleans Parish",
     "idss_area": "New Orleans Metro",
-    "category": "festival",
+    "category": "other",
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "major",
@@ -138,7 +138,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/talkin%e2%80%99-jazz%3a-in-concert-with-fred-kasten/209373/"
+    "source_url": "https://www.neworleans.com/event/saskia-walker-trio/209382/"
   },
   {
     "id": "roots-and-revelry-2026-12-11-52ad257",
@@ -247,6 +247,34 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Downtown Baton Rouge",
     "source_url": "https://downtownbatonrouge.org/discover-downtown/events/discovery-day-christmas-at-the-museum"
+  },
+  {
+    "id": "upcoming-events-2026-12-16-e595677",
+    "name": "Upcoming Events",
+    "dates": [
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "start": "2026-12-16T08:00:00-06:00",
+    "end": "2026-12-17T00:00:00-06:00",
+    "all_day": false,
+    "latitude": 30.449928,
+    "longitude": -91.167616,
+    "venue": "Location not listed",
+    "address": "Florida St. Baton Rouge, LA",
+    "city": "Florida St. Baton Rouge",
+    "state": "LA",
+    "parish_county": "",
+    "idss_area": "Baton Rouge Metro",
+    "category": "festival",
+    "outdoor_status": "partial",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.72,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Downtown Baton Rouge",
+    "source_url": "https://downtownbatonrouge.org/events/p2"
   },
   {
     "id": "joy-to-the-world-a-delya-russell-christmas-celebration-2026-12-16-ec87bf2",
