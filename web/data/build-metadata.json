@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T22:24:16-06:00",
-  "event_count": 8,
+  "generated_at": "2026-12-13T15:32:34-06:00",
+  "event_count": 7,
   "manual_event_count": 0,
-  "automated_event_count": 8,
-  "automated_candidate_count": 11,
-  "collection_window_start": "2026-12-12",
-  "collection_window_end": "2026-12-19",
+  "automated_event_count": 7,
+  "automated_candidate_count": 8,
+  "collection_window_start": "2026-12-13",
+  "collection_window_end": "2026-12-20",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -15,9 +15,9 @@
       "name": "NewOrleans.com",
       "success": true,
       "health": "healthy",
-      "detail_links": 29,
-      "discovered": 52,
-      "accepted": 6,
+      "detail_links": 31,
+      "discovered": 55,
+      "accepted": 2,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 198,
+      "detail_links": 186,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 16,
-      "discovered": 16,
+      "detail_links": 18,
+      "discovered": 17,
       "accepted": 1,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 132,
+      "detail_links": 116,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -143,18 +143,18 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": false,
-      "health": "failed",
-      "detail_links": 0,
-      "discovered": 0,
-      "accepted": 0,
-      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 401: Unauthorized"
+      "success": true,
+      "health": "healthy",
+      "detail_links": 52,
+      "discovered": 52,
+      "accepted": 2,
+      "error": null
     }
   ],
   "source_health": {
-    "healthy": 13,
+    "healthy": 14,
     "degraded": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."

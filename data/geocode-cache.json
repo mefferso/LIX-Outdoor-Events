@@ -522,5 +522,10 @@
     "longitude": -91.1876195,
     "display_name": "396, Saint Louis Street, Downtown Development District, Baton Rouge, East Baton Rouge Parish, Louisiana, 70802, United States"
   },
-  "6126 west park avenue, houma, la 70360": null
+  "6126 west park avenue, houma, la 70360": null,
+  "french quarter": {
+    "latitude": 29.9594926,
+    "longitude": -90.0655403,
+    "display_name": "French Quarter, New Orleans, Orleans Parish, Louisiana, 70116, United States"
+  }
 }
