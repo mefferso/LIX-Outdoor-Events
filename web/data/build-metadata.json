@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T03:32:52-06:00",
-  "event_count": 7,
+  "generated_at": "2026-12-12T22:24:16-06:00",
+  "event_count": 8,
   "manual_event_count": 0,
-  "automated_event_count": 7,
-  "automated_candidate_count": 9,
+  "automated_event_count": 8,
+  "automated_candidate_count": 11,
   "collection_window_start": "2026-12-12",
   "collection_window_end": "2026-12-19",
   "timezone": "America/Chicago",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 29,
       "discovered": 52,
-      "accepted": 4,
+      "accepted": 6,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 191,
+      "detail_links": 198,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -45,8 +45,8 @@
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 13,
-      "discovered": 12,
+      "detail_links": 8,
+      "discovered": 7,
       "accepted": 0,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 130,
+      "detail_links": 132,
       "discovered": 40,
       "accepted": 1,
       "error": null

@@ -114,6 +114,33 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
+    "id": "big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks-2026-12-12-bbb30a1",
+    "name": "Big Moni Luv Holiday Art Bizarre with Live Music by Monty Banks",
+    "dates": [
+      "2026-12-12"
+    ],
+    "start": "2026-12-12T00:00:00-06:00",
+    "end": "2026-12-12T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 29.9693,
+    "longitude": -90.0853,
+    "venue": "The Broadside",
+    "address": "New Orleans",
+    "city": "New Orleans",
+    "state": "LA",
+    "parish_county": "Orleans Parish",
+    "idss_area": "New Orleans Metro",
+    "category": "festival",
+    "outdoor_status": "partial",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "NewOrleans.com",
+    "source_url": "https://www.neworleans.com/event/big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks/210563/"
+  },
+  {
     "id": "christmas-past-festival-2026-12-12-14bc407",
     "name": "Christmas Past Festival",
     "dates": [
@@ -168,33 +195,6 @@
     "source_url": "https://www.neworleans.com/event/drum-circle-with-wesley-phillips-and-spirit-of-the-drums/209391/"
   },
   {
-    "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-12-25e8c24",
-    "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
-    "dates": [
-      "2026-12-12"
-    ],
-    "start": "2026-12-12T08:00:00-06:00",
-    "end": "2026-12-12T12:00:00-06:00",
-    "all_day": false,
-    "latitude": 30.451583,
-    "longitude": -91.185794,
-    "venue": "Red Stick Farmers Market",
-    "address": "501 Main Street, Baton Rouge, Louisiana 70802",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "parish_county": "East Baton Rouge Parish",
-    "idss_area": "Baton Rouge Metro",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Visit Baton Rouge",
-    "source_url": "https://www.visitbatonrouge.com/events/red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge/"
-  },
-  {
     "id": "discovery-day-christmas-at-the-museum-2026-12-12-7610301",
     "name": "Discovery Day: Christmas at the Museum",
     "dates": [
@@ -247,5 +247,32 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Sun Herald Events",
     "source_url": "https://www.sunherald.com/events/#/details/-joy-to-the-world-a-delya-russell-christmas-celebration/20418572/2026-12-16T18"
+  },
+  {
+    "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
+    "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
+    "dates": [
+      "2026-12-19"
+    ],
+    "start": "2026-12-19T08:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "all_day": false,
+    "latitude": 30.451583,
+    "longitude": -91.185794,
+    "venue": "Red Stick Farmers Market",
+    "address": "501 Main Street, Baton Rouge, Louisiana 70802",
+    "city": "Baton Rouge",
+    "state": "Louisiana",
+    "parish_county": "East Baton Rouge Parish",
+    "idss_area": "Baton Rouge Metro",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Visit Baton Rouge",
+    "source_url": "https://www.visitbatonrouge.com/events/red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge/"
   }
 ]
