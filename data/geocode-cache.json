@@ -527,5 +527,10 @@
     "latitude": 29.9594926,
     "longitude": -90.0655403,
     "display_name": "French Quarter, New Orleans, Orleans Parish, Louisiana, 70116, United States"
+  },
+  "405 blaize ave bay st. louis, mississippi 39520": {
+    "latitude": 30.306966,
+    "longitude": -89.3376299,
+    "display_name": "405, Blaize Avenue, Bay St. Louis, Hancock County, Mississippi, 39520, United States"
   }
 }

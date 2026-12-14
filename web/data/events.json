@@ -114,33 +114,6 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "roots-and-revelry-2026-12-13-fcc4993",
-    "name": "Roots and Revelry",
-    "dates": [
-      "2026-12-13"
-    ],
-    "start": "2026-12-13T09:15:00-06:00",
-    "end": "2026-12-13T12:00:00-06:00",
-    "all_day": false,
-    "latitude": 30.36858,
-    "longitude": -89.085269,
-    "venue": "st. peter's by-the-sea episcopal church",
-    "address": "1909 15TH STREET, Gulfport, MS 39507",
-    "city": "Gulfport",
-    "state": "MS",
-    "parish_county": "Harrison County",
-    "idss_area": "Mississippi Coast",
-    "category": "festival",
-    "outdoor_status": "partial",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.72,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Sun Herald Events",
-    "source_url": "https://www.sunherald.com/events/#/details/roots-and-revelry/20512308/2026-12-13T09"
-  },
-  {
     "id": "joy-to-the-world-a-delya-russell-christmas-celebration-2026-12-16-ec87bf2",
     "name": "\"Joy To The World\" A Delya Russell Christmas Celebration",
     "dates": [
@@ -168,23 +141,23 @@
     "source_url": "https://www.sunherald.com/events/#/details/-joy-to-the-world-a-delya-russell-christmas-celebration/20418572/2026-12-16T18"
   },
   {
-    "id": "christmas-in-folsom-2026-12-19-5197224",
-    "name": "Christmas in Folsom",
+    "id": "eden-isles-christmas-boat-parade-2026-12-19-3c6305e",
+    "name": "Eden Isles Christmas Boat Parade",
     "dates": [
       "2026-12-19"
     ],
     "start": "2026-12-19T00:00:00-06:00",
     "end": "2026-12-19T00:00:00-06:00",
     "all_day": true,
-    "latitude": 30.631269,
-    "longitude": -90.186631,
-    "venue": "Moise Park",
-    "address": "82378 June St., Folsom, LA 70437",
-    "city": "Folsom",
+    "latitude": 30.275195,
+    "longitude": -89.781175,
+    "venue": "Starts at Phil's Marina Cafe and ends at The Blue Crab",
+    "address": "Slidell, LA 70458",
+    "city": "Slidell",
     "state": "LA",
-    "parish_county": "",
+    "parish_county": "St. Tammany Parish",
     "idss_area": "Northshore",
-    "category": "festival",
+    "category": "race_parade",
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "moderate",
@@ -192,7 +165,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/christmas-in-folsom/10950/"
+    "source_url": "https://www.visitthenorthshore.com/event/eden-isles-christmas-boat-parade/11504/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
@@ -222,31 +195,30 @@
     "source_url": "https://www.visitbatonrouge.com/events/red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge/"
   },
   {
-    "id": "upcoming-events-2026-12-19-93f0aa3",
-    "name": "Upcoming Events",
+    "id": "5th-annual-winter-solstice-lantern-parade-beach-bonfire-2026-12-21-4c22d57",
+    "name": "5th Annual Winter Solstice Lantern Parade & Beach Bonfire",
     "dates": [
-      "2026-12-19",
-      "2026-12-20"
+      "2026-12-21"
     ],
-    "start": "2026-12-19T08:00:00-06:00",
-    "end": "2026-12-20T00:00:00-06:00",
+    "start": "2026-12-21T00:00:00-06:00",
+    "end": "2026-12-21T23:59:00-06:00",
     "all_day": false,
-    "latitude": 30.449928,
-    "longitude": -91.167616,
-    "venue": "Location not listed",
-    "address": "Florida St. Baton Rouge, LA",
-    "city": "Florida St. Baton Rouge",
-    "state": "LA",
+    "latitude": 30.306966,
+    "longitude": -89.33763,
+    "venue": "405 Blaize Ave Bay St. Louis, Mississippi 39520",
+    "address": "",
+    "city": "",
+    "state": "",
     "parish_county": "",
-    "idss_area": "Baton Rouge Metro",
-    "category": "festival",
-    "outdoor_status": "partial",
+    "idss_area": "",
+    "category": "race_parade",
+    "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "moderate",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.72,
+    "location_confidence": 0.72,
+    "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Downtown Baton Rouge",
-    "source_url": "https://downtownbatonrouge.org/events/p2"
+    "source_name": "Coastal Mississippi",
+    "source_url": "https://www.coastalmississippi.com/events/5th-annual-winter-solstice-lantern-parade-beach-bonfire/"
   }
 ]

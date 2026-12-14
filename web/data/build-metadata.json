@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T15:32:34-06:00",
-  "event_count": 7,
+  "generated_at": "2026-12-14T08:01:36-06:00",
+  "event_count": 6,
   "manual_event_count": 0,
-  "automated_event_count": 7,
-  "automated_candidate_count": 8,
-  "collection_window_start": "2026-12-13",
-  "collection_window_end": "2026-12-20",
+  "automated_event_count": 6,
+  "automated_candidate_count": 7,
+  "collection_window_start": "2026-12-14",
+  "collection_window_end": "2026-12-21",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 186,
+      "detail_links": 184,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 18,
-      "discovered": 17,
+      "detail_links": 227,
+      "discovered": 23,
       "accepted": 1,
       "error": null
     },
@@ -45,8 +45,8 @@
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 8,
-      "discovered": 7,
+      "detail_links": 7,
+      "discovered": 6,
       "accepted": 0,
       "error": null
     },
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3200,
-      "discovered": 19,
-      "accepted": 1,
+      "detail_links": 3201,
+      "discovered": 18,
+      "accepted": 0,
       "error": null
     },
     {
@@ -135,9 +135,9 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 116,
+      "detail_links": 111,
       "discovered": 40,
-      "accepted": 1,
+      "accepted": 2,
       "error": null
     },
     {
@@ -145,9 +145,9 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 52,
-      "discovered": 52,
-      "accepted": 2,
+      "detail_links": 51,
+      "discovered": 51,
+      "accepted": 1,
       "error": null
     }
   ],
