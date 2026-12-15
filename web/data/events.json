@@ -114,6 +114,33 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
+    "id": "arrowhead-jazz-band-with-haruka-kikuchi-herman-lebeaux-2026-12-15-694b50e",
+    "name": "Arrowhead Jazz Band with Haruka Kikuchi & Herman LeBeaux",
+    "dates": [
+      "2026-12-15"
+    ],
+    "start": "2026-12-15T00:00:00-06:00",
+    "end": "2026-12-15T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 29.956142,
+    "longitude": -90.073393,
+    "venue": "The New Orleans Jazz National Historical Park",
+    "address": "New Orleans",
+    "city": "New Orleans",
+    "state": "",
+    "parish_county": "Orleans Parish",
+    "idss_area": "New Orleans Metro",
+    "category": "other",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "major",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "NewOrleans.com",
+    "source_url": "https://www.neworleans.com/event/arrowhead-jazz-band-with-haruka-kikuchi-%26-herman-lebeaux/209410/"
+  },
+  {
     "id": "joy-to-the-world-a-delya-russell-christmas-celebration-2026-12-16-ec87bf2",
     "name": "\"Joy To The World\" A Delya Russell Christmas Celebration",
     "dates": [
@@ -215,7 +242,7 @@
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "moderate",
-    "location_confidence": 0.72,
+    "location_confidence": 0.78,
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Coastal Mississippi",
