@@ -114,13 +114,13 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "arrowhead-jazz-band-with-haruka-kikuchi-herman-lebeaux-2026-12-15-694b50e",
-    "name": "Arrowhead Jazz Band with Haruka Kikuchi & Herman LeBeaux",
+    "id": "larry-sieberth-2026-12-16-94843ce",
+    "name": "Larry Sieberth",
     "dates": [
-      "2026-12-15"
+      "2026-12-16"
     ],
-    "start": "2026-12-15T00:00:00-06:00",
-    "end": "2026-12-15T00:00:00-06:00",
+    "start": "2026-12-16T00:00:00-06:00",
+    "end": "2026-12-16T00:00:00-06:00",
     "all_day": true,
     "latitude": 29.956142,
     "longitude": -90.073393,
@@ -138,7 +138,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/arrowhead-jazz-band-with-haruka-kikuchi-%26-herman-lebeaux/209410/"
+    "source_url": "https://www.neworleans.com/event/larry-sieberth/209812/"
   },
   {
     "id": "joy-to-the-world-a-delya-russell-christmas-celebration-2026-12-16-ec87bf2",
@@ -168,23 +168,23 @@
     "source_url": "https://www.sunherald.com/events/#/details/-joy-to-the-world-a-delya-russell-christmas-celebration/20418572/2026-12-16T18"
   },
   {
-    "id": "eden-isles-christmas-boat-parade-2026-12-19-3c6305e",
-    "name": "Eden Isles Christmas Boat Parade",
+    "id": "christmas-in-folsom-2026-12-19-5197224",
+    "name": "Christmas in Folsom",
     "dates": [
       "2026-12-19"
     ],
     "start": "2026-12-19T00:00:00-06:00",
     "end": "2026-12-19T00:00:00-06:00",
     "all_day": true,
-    "latitude": 30.275195,
-    "longitude": -89.781175,
-    "venue": "Starts at Phil's Marina Cafe and ends at The Blue Crab",
-    "address": "Slidell, LA 70458",
-    "city": "Slidell",
+    "latitude": 30.631269,
+    "longitude": -90.186631,
+    "venue": "Moise Park",
+    "address": "82378 June St., Folsom, LA 70437",
+    "city": "Folsom",
     "state": "LA",
-    "parish_county": "St. Tammany Parish",
+    "parish_county": "",
     "idss_area": "Northshore",
-    "category": "race_parade",
+    "category": "festival",
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "moderate",
@@ -192,7 +192,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/eden-isles-christmas-boat-parade/11504/"
+    "source_url": "https://www.visitthenorthshore.com/event/christmas-in-folsom/10950/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
@@ -247,5 +247,33 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Coastal Mississippi",
     "source_url": "https://www.coastalmississippi.com/events/5th-annual-winter-solstice-lantern-parade-beach-bonfire/"
+  },
+  {
+    "id": "upcoming-events-2026-12-23-be407e1",
+    "name": "Upcoming Events",
+    "dates": [
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "start": "2026-12-23T08:00:00-06:00",
+    "end": "2026-12-24T00:00:00-06:00",
+    "all_day": false,
+    "latitude": 30.449928,
+    "longitude": -91.167616,
+    "venue": "Location not listed",
+    "address": "Florida St. Baton Rouge, LA",
+    "city": "Florida St. Baton Rouge",
+    "state": "LA",
+    "parish_county": "",
+    "idss_area": "Baton Rouge Metro",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Downtown Baton Rouge",
+    "source_url": "https://downtownbatonrouge.org/events/p2"
   }
 ]
