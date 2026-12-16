@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T02:32:41-06:00",
-  "event_count": 8,
+  "generated_at": "2026-12-16T15:02:54-06:00",
+  "event_count": 6,
   "manual_event_count": 0,
-  "automated_event_count": 8,
-  "automated_candidate_count": 10,
+  "automated_event_count": 6,
+  "automated_candidate_count": 8,
   "collection_window_start": "2026-12-16",
   "collection_window_end": "2026-12-23",
   "timezone": "America/Chicago",
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 173,
+      "detail_links": 180,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 223,
-      "discovered": 22,
-      "accepted": 1,
+      "detail_links": 224,
+      "discovered": 23,
+      "accepted": 0,
       "error": null
     },
     {
@@ -93,12 +93,12 @@
     {
       "key": "lsu_football",
       "name": "LSU Athletics",
-      "success": false,
-      "health": "failed",
+      "success": true,
+      "health": "healthy",
       "detail_links": 0,
-      "discovered": 0,
+      "discovered": 10,
       "accepted": 0,
-      "error": "source returned zero events"
+      "error": null
     },
     {
       "key": "mardigras_neworleans",
@@ -115,8 +115,8 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3201,
-      "discovered": 18,
+      "detail_links": 3200,
+      "discovered": 19,
       "accepted": 1,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 106,
+      "detail_links": 108,
       "discovered": 40,
       "accepted": 2,
       "error": null
@@ -144,17 +144,17 @@
       "key": "sunherald_events",
       "name": "Sun Herald Events",
       "success": true,
-      "health": "healthy",
-      "detail_links": 53,
-      "discovered": 53,
-      "accepted": 1,
+      "health": "degraded",
+      "detail_links": 52,
+      "discovered": 0,
+      "accepted": 0,
       "error": null
     }
   ],
   "source_health": {
     "healthy": 13,
-    "degraded": 0,
-    "failed": 1,
+    "degraded": 1,
+    "failed": 0,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."

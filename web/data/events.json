@@ -141,60 +141,6 @@
     "source_url": "https://www.neworleans.com/event/larry-sieberth/209812/"
   },
   {
-    "id": "joy-to-the-world-a-delya-russell-christmas-celebration-2026-12-16-ec87bf2",
-    "name": "\"Joy To The World\" A Delya Russell Christmas Celebration",
-    "dates": [
-      "2026-12-16"
-    ],
-    "start": "2026-12-16T18:00:00-06:00",
-    "end": null,
-    "all_day": false,
-    "latitude": 30.396939,
-    "longitude": -88.889353,
-    "venue": "Ground Zero Blues Club Biloxi & Restaurant",
-    "address": "814 Howard Ave, Biloxi, MS 39530",
-    "city": "Biloxi",
-    "state": "MS",
-    "parish_county": "Harrison County",
-    "idss_area": "Mississippi Coast",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Sun Herald Events",
-    "source_url": "https://www.sunherald.com/events/#/details/-joy-to-the-world-a-delya-russell-christmas-celebration/20418572/2026-12-16T18"
-  },
-  {
-    "id": "christmas-in-folsom-2026-12-19-5197224",
-    "name": "Christmas in Folsom",
-    "dates": [
-      "2026-12-19"
-    ],
-    "start": "2026-12-19T00:00:00-06:00",
-    "end": "2026-12-19T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 30.631269,
-    "longitude": -90.186631,
-    "venue": "Moise Park",
-    "address": "82378 June St., Folsom, LA 70437",
-    "city": "Folsom",
-    "state": "LA",
-    "parish_county": "",
-    "idss_area": "Northshore",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/christmas-in-folsom/10950/"
-  },
-  {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
     "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
     "dates": [
