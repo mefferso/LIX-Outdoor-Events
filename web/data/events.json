@@ -114,13 +114,13 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "larry-sieberth-2026-12-16-94843ce",
-    "name": "Larry Sieberth",
+    "id": "duo-louisiane-with-washboard-chaz-and-glen-hartman-2026-12-17-8490449",
+    "name": "Duo Louisiane with Washboard Chaz and Glen Hartman",
     "dates": [
-      "2026-12-16"
+      "2026-12-17"
     ],
-    "start": "2026-12-16T00:00:00-06:00",
-    "end": "2026-12-16T00:00:00-06:00",
+    "start": "2026-12-17T00:00:00-06:00",
+    "end": "2026-12-17T00:00:00-06:00",
     "all_day": true,
     "latitude": 29.956142,
     "longitude": -90.073393,
@@ -138,7 +138,7 @@
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/larry-sieberth/209812/"
+    "source_url": "https://www.neworleans.com/event/duo-louisiane-with-washboard-chaz-and-glen-hartman/209828/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
@@ -195,14 +195,15 @@
     "source_url": "https://www.coastalmississippi.com/events/5th-annual-winter-solstice-lantern-parade-beach-bonfire/"
   },
   {
-    "id": "upcoming-events-2026-12-23-be407e1",
+    "id": "upcoming-events-2026-12-24-ce94a31",
     "name": "Upcoming Events",
     "dates": [
-      "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
     ],
-    "start": "2026-12-23T08:00:00-06:00",
-    "end": "2026-12-24T00:00:00-06:00",
+    "start": "2026-12-24T08:00:00-06:00",
+    "end": "2026-12-26T00:00:00-06:00",
     "all_day": false,
     "latitude": 30.449928,
     "longitude": -91.167616,
