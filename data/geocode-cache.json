@@ -532,5 +532,10 @@
     "latitude": 30.306966,
     "longitude": -89.3376299,
     "display_name": "405, Blaize Avenue, Bay St. Louis, Hancock County, Mississippi, 39520, United States"
+  },
+  "7883 main street, houma, la 70360": {
+    "latitude": 29.5971669,
+    "longitude": -90.7231071,
+    "display_name": "7883, Main Street, Houma, Terrebonne Parish, Louisiana, 70360, United States"
   }
 }

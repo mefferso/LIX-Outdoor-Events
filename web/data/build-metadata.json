@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:01:06-06:00",
+  "generated_at": "2026-12-17T16:03:32-06:00",
   "event_count": 6,
   "manual_event_count": 0,
   "automated_event_count": 6,
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 173,
+      "detail_links": 180,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 223,
-      "discovered": 23,
+      "detail_links": 221,
+      "discovered": 24,
       "accepted": 0,
       "error": null
     },
@@ -45,8 +45,8 @@
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 7,
-      "discovered": 6,
+      "detail_links": 11,
+      "discovered": 10,
       "accepted": 0,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 110,
+      "detail_links": 135,
       "discovered": 40,
       "accepted": 2,
       "error": null
@@ -144,16 +144,16 @@
       "key": "sunherald_events",
       "name": "Sun Herald Events",
       "success": true,
-      "health": "degraded",
+      "health": "healthy",
       "detail_links": 51,
-      "discovered": 0,
+      "discovered": 51,
       "accepted": 0,
       "error": null
     }
   ],
   "source_health": {
-    "healthy": 13,
-    "degraded": 1,
+    "healthy": 14,
+    "degraded": 0,
     "failed": 0,
     "total": 14
   },
