@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T16:03:32-06:00",
-  "event_count": 6,
+  "generated_at": "2026-12-17T23:20:33-06:00",
+  "event_count": 7,
   "manual_event_count": 0,
-  "automated_event_count": 6,
-  "automated_candidate_count": 8,
+  "automated_event_count": 7,
+  "automated_candidate_count": 9,
   "collection_window_start": "2026-12-17",
   "collection_window_end": "2026-12-24",
   "timezone": "America/Chicago",
@@ -37,7 +37,7 @@
       "health": "healthy",
       "detail_links": 221,
       "discovered": 24,
-      "accepted": 0,
+      "accepted": 1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 135,
+      "detail_links": 136,
       "discovered": 40,
       "accepted": 2,
       "error": null
