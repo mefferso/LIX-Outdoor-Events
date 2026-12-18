@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T23:20:33-06:00",
-  "event_count": 7,
+  "generated_at": "2026-12-18T06:43:26-06:00",
+  "event_count": 5,
   "manual_event_count": 0,
-  "automated_event_count": 7,
-  "automated_candidate_count": 9,
-  "collection_window_start": "2026-12-17",
-  "collection_window_end": "2026-12-24",
+  "automated_event_count": 5,
+  "automated_candidate_count": 5,
+  "collection_window_start": "2026-12-18",
+  "collection_window_end": "2026-12-25",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -13,19 +13,19 @@
     {
       "key": "neworleans",
       "name": "NewOrleans.com",
-      "success": true,
-      "health": "healthy",
-      "detail_links": 30,
-      "discovered": 55,
-      "accepted": 4,
-      "error": null
+      "success": false,
+      "health": "failed",
+      "detail_links": 0,
+      "discovered": 0,
+      "accepted": 0,
+      "error": "fetch failed for https://www.neworleans.com/events/: HTTP Error 403: Forbidden"
     },
     {
       "key": "visitbatonrouge",
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 180,
+      "detail_links": 171,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -33,12 +33,12 @@
     {
       "key": "northshore",
       "name": "Louisiana Northshore",
-      "success": true,
-      "health": "healthy",
+      "success": false,
+      "health": "failed",
       "detail_links": 221,
-      "discovered": 24,
-      "accepted": 1,
-      "error": null
+      "discovered": 0,
+      "accepted": 0,
+      "error": "source returned zero events"
     },
     {
       "key": "houma",
@@ -115,9 +115,9 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3200,
-      "discovered": 19,
-      "accepted": 1,
+      "detail_links": 3201,
+      "discovered": 18,
+      "accepted": 0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 136,
+      "detail_links": 134,
       "discovered": 40,
       "accepted": 2,
       "error": null
@@ -145,16 +145,16 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 51,
-      "discovered": 51,
+      "detail_links": 52,
+      "discovered": 52,
       "accepted": 0,
       "error": null
     }
   ],
   "source_health": {
-    "healthy": 14,
+    "healthy": 12,
     "degraded": 0,
-    "failed": 0,
+    "failed": 2,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
