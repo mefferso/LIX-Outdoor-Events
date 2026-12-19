@@ -537,5 +537,10 @@
     "latitude": 29.5971669,
     "longitude": -90.7231071,
     "display_name": "7883, Main Street, Houma, Terrebonne Parish, Louisiana, 70360, United States"
+  },
+  "400 veterans ave biloxi, mississippi": {
+    "latitude": 30.4102617,
+    "longitude": -88.9489743,
+    "display_name": "Gulf Coast Veterans Health Care System, 400, Veterans Avenue, Biloxi, Harrison County, Mississippi, 39531, United States"
   }
 }

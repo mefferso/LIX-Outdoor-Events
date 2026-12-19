@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T23:09:54-06:00",
-  "event_count": 6,
+  "generated_at": "2026-12-19T06:03:14-06:00",
+  "event_count": 7,
   "manual_event_count": 0,
-  "automated_event_count": 6,
-  "automated_candidate_count": 8,
-  "collection_window_start": "2026-12-18",
-  "collection_window_end": "2026-12-25",
+  "automated_event_count": 7,
+  "automated_candidate_count": 9,
+  "collection_window_start": "2026-12-19",
+  "collection_window_end": "2026-12-26",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 178,
+      "detail_links": 163,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 217,
-      "discovered": 22,
-      "accepted": 1,
+      "detail_links": 15,
+      "discovered": 13,
+      "accepted": 2,
       "error": null
     },
     {
@@ -93,12 +93,12 @@
     {
       "key": "lsu_football",
       "name": "LSU Athletics",
-      "success": false,
-      "health": "failed",
+      "success": true,
+      "health": "healthy",
       "detail_links": 0,
-      "discovered": 0,
+      "discovered": 10,
       "accepted": 0,
-      "error": "source returned zero events"
+      "error": null
     },
     {
       "key": "mardigras_neworleans",
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 134,
+      "detail_links": 131,
       "discovered": 40,
       "accepted": 2,
       "error": null
@@ -143,12 +143,12 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": true,
-      "health": "healthy",
-      "detail_links": 52,
-      "discovered": 52,
+      "success": false,
+      "health": "failed",
+      "detail_links": 0,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 403: Forbidden"
     }
   ],
   "source_health": {
