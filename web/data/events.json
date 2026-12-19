@@ -114,33 +114,6 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "christmas-in-folsom-2026-12-19-5197224",
-    "name": "Christmas in Folsom",
-    "dates": [
-      "2026-12-19"
-    ],
-    "start": "2026-12-19T00:00:00-06:00",
-    "end": "2026-12-19T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 30.631269,
-    "longitude": -90.186631,
-    "venue": "Moise Park",
-    "address": "82378 June St., Folsom, LA 70437",
-    "city": "Folsom",
-    "state": "LA",
-    "parish_county": "",
-    "idss_area": "Northshore",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/christmas-in-folsom/10950/"
-  },
-  {
     "id": "drum-circle-with-wesley-phillips-and-spirit-of-the-drums-2026-12-19-5745be4",
     "name": "Drum Circle with Wesley Phillips and Spirit of the Drums",
     "dates": [
@@ -168,31 +141,31 @@
     "source_url": "https://www.neworleans.com/event/drum-circle-with-wesley-phillips-and-spirit-of-the-drums/209428/"
   },
   {
-    "id": "eden-isles-christmas-boat-parade-2026-12-19-3c6305e",
-    "name": "Eden Isles Christmas Boat Parade",
+    "id": "merry-madisonville-twinkle-on-the-tchefuncte-2026-12-19-84baebb",
+    "name": "Merry Madisonville: Twinkle on the Tchefuncte",
     "dates": [
       "2026-12-19"
     ],
     "start": "2026-12-19T00:00:00-06:00",
     "end": "2026-12-19T00:00:00-06:00",
     "all_day": true,
-    "latitude": 30.275195,
-    "longitude": -89.781175,
-    "venue": "Starts at Phil's Marina Cafe and ends at The Blue Crab",
-    "address": "Slidell, LA 70458",
-    "city": "Slidell",
+    "latitude": 30.404361,
+    "longitude": -90.157023,
+    "venue": "Madisonville's Tchefuncte Riverfront",
+    "address": "Madisonville, LA 70447",
+    "city": "Madisonville",
     "state": "LA",
     "parish_county": "St. Tammany Parish",
     "idss_area": "Northshore",
-    "category": "race_parade",
-    "outdoor_status": "outdoor",
+    "category": "coastal_marine",
+    "outdoor_status": "partial",
     "origin": "automated",
     "importance": "moderate",
     "location_confidence": 0.96,
-    "outdoor_confidence": 0.78,
+    "outdoor_confidence": 0.72,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/eden-isles-christmas-boat-parade/11504/"
+    "source_url": "https://www.visitthenorthshore.com/event/merry-madisonville%3a-twinkle-on-the-tchefuncte/9604/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
