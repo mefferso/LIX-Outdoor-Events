@@ -141,58 +141,31 @@
     "source_url": "https://www.neworleans.com/event/drum-circle-with-wesley-phillips-and-spirit-of-the-drums/209428/"
   },
   {
-    "id": "merry-madisonville-twinkle-on-the-tchefuncte-2026-12-19-84baebb",
-    "name": "Merry Madisonville: Twinkle on the Tchefuncte",
+    "id": "krewe-of-kringle-golf-cart-parade-2026-12-20-cb69d07",
+    "name": "Krewe of Kringle Golf Cart Parade",
     "dates": [
-      "2026-12-19"
+      "2026-12-20"
     ],
-    "start": "2026-12-19T00:00:00-06:00",
-    "end": "2026-12-19T00:00:00-06:00",
+    "start": "2026-12-20T00:00:00-06:00",
+    "end": "2026-12-20T00:00:00-06:00",
     "all_day": true,
-    "latitude": 30.404361,
-    "longitude": -90.157023,
-    "venue": "Madisonville's Tchefuncte Riverfront",
-    "address": "Madisonville, LA 70447",
-    "city": "Madisonville",
+    "latitude": 30.275195,
+    "longitude": -89.781175,
+    "venue": "Olde Towne Slidell from City Hall to Griffith Park",
+    "address": "Slidell, LA 70458",
+    "city": "Slidell",
     "state": "LA",
     "parish_county": "St. Tammany Parish",
     "idss_area": "Northshore",
-    "category": "coastal_marine",
-    "outdoor_status": "partial",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.72,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/merry-madisonville%3a-twinkle-on-the-tchefuncte/9604/"
-  },
-  {
-    "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-19-3267b07",
-    "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
-    "dates": [
-      "2026-12-19"
-    ],
-    "start": "2026-12-19T08:00:00-06:00",
-    "end": "2026-12-19T12:00:00-06:00",
-    "all_day": false,
-    "latitude": 30.451583,
-    "longitude": -91.185794,
-    "venue": "Red Stick Farmers Market",
-    "address": "501 Main Street, Baton Rouge, Louisiana 70802",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "parish_county": "East Baton Rouge Parish",
-    "idss_area": "Baton Rouge Metro",
-    "category": "festival",
+    "category": "race_parade",
     "outdoor_status": "outdoor",
     "origin": "automated",
     "importance": "moderate",
-    "location_confidence": 0.78,
+    "location_confidence": 0.96,
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Visit Baton Rouge",
-    "source_url": "https://www.visitbatonrouge.com/events/red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge/"
+    "source_name": "Louisiana Northshore",
+    "source_url": "https://www.visitthenorthshore.com/event/krewe-of-kringle-golf-cart-parade/9571/"
   },
   {
     "id": "5th-annual-winter-solstice-lantern-parade-beach-bonfire-2026-12-21-4c22d57",
@@ -220,5 +193,32 @@
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "Coastal Mississippi",
     "source_url": "https://www.coastalmississippi.com/events/5th-annual-winter-solstice-lantern-parade-beach-bonfire/"
+  },
+  {
+    "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-26-b3c57d1",
+    "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
+    "dates": [
+      "2026-12-26"
+    ],
+    "start": "2026-12-26T08:00:00-06:00",
+    "end": "2026-12-26T12:00:00-06:00",
+    "all_day": false,
+    "latitude": 30.451583,
+    "longitude": -91.185794,
+    "venue": "Red Stick Farmers Market",
+    "address": "501 Main Street, Baton Rouge, Louisiana 70802",
+    "city": "Baton Rouge",
+    "state": "Louisiana",
+    "parish_county": "East Baton Rouge Parish",
+    "idss_area": "Baton Rouge Metro",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Visit Baton Rouge",
+    "source_url": "https://www.visitbatonrouge.com/events/red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge/"
   }
 ]
