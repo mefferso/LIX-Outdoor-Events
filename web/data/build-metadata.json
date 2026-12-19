@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:58:01-06:00",
-  "event_count": 5,
+  "generated_at": "2026-12-18T23:09:54-06:00",
+  "event_count": 6,
   "manual_event_count": 0,
-  "automated_event_count": 5,
-  "automated_candidate_count": 7,
+  "automated_event_count": 6,
+  "automated_candidate_count": 8,
   "collection_window_start": "2026-12-18",
   "collection_window_end": "2026-12-25",
   "timezone": "America/Chicago",
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 15,
-      "discovered": 13,
-      "accepted": 0,
+      "detail_links": 217,
+      "discovered": 22,
+      "accepted": 1,
       "error": null
     },
     {
@@ -93,12 +93,12 @@
     {
       "key": "lsu_football",
       "name": "LSU Athletics",
-      "success": true,
-      "health": "healthy",
+      "success": false,
+      "health": "failed",
       "detail_links": 0,
-      "discovered": 10,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "source returned zero events"
     },
     {
       "key": "mardigras_neworleans",
@@ -152,9 +152,9 @@
     }
   ],
   "source_health": {
-    "healthy": 14,
+    "healthy": 13,
     "degraded": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
