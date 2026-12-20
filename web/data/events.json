@@ -141,33 +141,6 @@
     "source_url": "https://www.neworleans.com/event/big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks/210563/"
   },
   {
-    "id": "krewe-of-kringle-golf-cart-parade-2026-12-20-cb69d07",
-    "name": "Krewe of Kringle Golf Cart Parade",
-    "dates": [
-      "2026-12-20"
-    ],
-    "start": "2026-12-20T00:00:00-06:00",
-    "end": "2026-12-20T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 30.275195,
-    "longitude": -89.781175,
-    "venue": "Olde Towne Slidell from City Hall to Griffith Park",
-    "address": "Slidell, LA 70458",
-    "city": "Slidell",
-    "state": "LA",
-    "parish_county": "St. Tammany Parish",
-    "idss_area": "Northshore",
-    "category": "race_parade",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.96,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Louisiana Northshore",
-    "source_url": "https://www.visitthenorthshore.com/event/krewe-of-kringle-golf-cart-parade/9571/"
-  },
-  {
     "id": "5th-annual-winter-solstice-lantern-parade-beach-bonfire-2026-12-21-4c22d57",
     "name": "5th Annual Winter Solstice Lantern Parade & Beach Bonfire",
     "dates": [
