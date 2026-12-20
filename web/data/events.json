@@ -114,31 +114,31 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "drum-circle-with-wesley-phillips-and-spirit-of-the-drums-2026-12-19-5745be4",
-    "name": "Drum Circle with Wesley Phillips and Spirit of the Drums",
+    "id": "big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks-2026-12-20-a6e6db9",
+    "name": "Big Moni Luv Holiday Art Bizarre with Live Music by Monty Banks",
     "dates": [
-      "2026-12-19"
+      "2026-12-20"
     ],
-    "start": "2026-12-19T00:00:00-06:00",
-    "end": "2026-12-19T00:00:00-06:00",
+    "start": "2026-12-20T00:00:00-06:00",
+    "end": "2026-12-20T00:00:00-06:00",
     "all_day": true,
-    "latitude": 29.956142,
-    "longitude": -90.073393,
-    "venue": "The New Orleans Jazz National Historical Park",
+    "latitude": 29.9693,
+    "longitude": -90.0853,
+    "venue": "The Broadside",
     "address": "New Orleans",
     "city": "New Orleans",
-    "state": "",
+    "state": "LA",
     "parish_county": "Orleans Parish",
     "idss_area": "New Orleans Metro",
-    "category": "other",
-    "outdoor_status": "outdoor",
+    "category": "festival",
+    "outdoor_status": "partial",
     "origin": "automated",
-    "importance": "major",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.78,
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
     "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/drum-circle-with-wesley-phillips-and-spirit-of-the-drums/209428/"
+    "source_url": "https://www.neworleans.com/event/big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks/210563/"
   },
   {
     "id": "krewe-of-kringle-golf-cart-parade-2026-12-20-cb69d07",
