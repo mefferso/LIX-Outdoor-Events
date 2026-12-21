@@ -114,33 +114,6 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks-2026-12-20-a6e6db9",
-    "name": "Big Moni Luv Holiday Art Bizarre with Live Music by Monty Banks",
-    "dates": [
-      "2026-12-20"
-    ],
-    "start": "2026-12-20T00:00:00-06:00",
-    "end": "2026-12-20T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 29.9693,
-    "longitude": -90.0853,
-    "venue": "The Broadside",
-    "address": "New Orleans",
-    "city": "New Orleans",
-    "state": "LA",
-    "parish_county": "Orleans Parish",
-    "idss_area": "New Orleans Metro",
-    "category": "festival",
-    "outdoor_status": "partial",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.99,
-    "outdoor_confidence": 0.99,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/big-moni-luv-holiday-art-bizarre-with-live-music-by-monty-banks/210563/"
-  },
-  {
     "id": "5th-annual-winter-solstice-lantern-parade-beach-bonfire-2026-12-21-4c22d57",
     "name": "5th Annual Winter Solstice Lantern Parade & Beach Bonfire",
     "dates": [

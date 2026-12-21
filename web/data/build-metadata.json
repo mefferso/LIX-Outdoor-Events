@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T23:38:04-06:00",
-  "event_count": 5,
+  "generated_at": "2026-12-21T09:16:27-06:00",
+  "event_count": 4,
   "manual_event_count": 0,
-  "automated_event_count": 5,
-  "automated_candidate_count": 7,
-  "collection_window_start": "2026-12-20",
-  "collection_window_end": "2026-12-27",
+  "automated_event_count": 4,
+  "automated_candidate_count": 5,
+  "collection_window_start": "2026-12-21",
+  "collection_window_end": "2026-12-28",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -16,8 +16,8 @@
       "success": true,
       "health": "healthy",
       "detail_links": 30,
-      "discovered": 55,
-      "accepted": 4,
+      "discovered": 53,
+      "accepted": 2,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 161,
+      "detail_links": 157,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 202,
-      "discovered": 24,
+      "detail_links": 13,
+      "discovered": 12,
       "accepted": 0,
       "error": null
     },
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 116,
+      "detail_links": 114,
       "discovered": 40,
       "accepted": 2,
       "error": null
