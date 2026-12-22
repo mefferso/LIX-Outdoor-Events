@@ -114,31 +114,31 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
-    "id": "5th-annual-winter-solstice-lantern-parade-beach-bonfire-2026-12-21-4c22d57",
-    "name": "5th Annual Winter Solstice Lantern Parade & Beach Bonfire",
+    "id": "arrowhead-jazz-band-with-bejamin-cousins-kay-lewis-herman-lebeaux-2026-12-22-7bda727",
+    "name": "Arrowhead Jazz Band with Bejamin Cousins, Kay Lewis & Herman LeBeaux",
     "dates": [
-      "2026-12-21"
+      "2026-12-22"
     ],
-    "start": "2026-12-21T00:00:00-06:00",
-    "end": "2026-12-21T23:59:00-06:00",
-    "all_day": false,
-    "latitude": 30.306966,
-    "longitude": -89.33763,
-    "venue": "405 Blaize Ave Bay St. Louis, Mississippi 39520",
-    "address": "",
-    "city": "",
+    "start": "2026-12-22T00:00:00-06:00",
+    "end": "2026-12-22T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 29.956142,
+    "longitude": -90.073393,
+    "venue": "The New Orleans Jazz National Historical Park",
+    "address": "New Orleans",
+    "city": "New Orleans",
     "state": "",
-    "parish_county": "",
-    "idss_area": "",
-    "category": "race_parade",
+    "parish_county": "Orleans Parish",
+    "idss_area": "New Orleans Metro",
+    "category": "other",
     "outdoor_status": "outdoor",
     "origin": "automated",
-    "importance": "moderate",
+    "importance": "major",
     "location_confidence": 0.78,
     "outdoor_confidence": 0.78,
     "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Coastal Mississippi",
-    "source_url": "https://www.coastalmississippi.com/events/5th-annual-winter-solstice-lantern-parade-beach-bonfire/"
+    "source_name": "NewOrleans.com",
+    "source_url": "https://www.neworleans.com/event/arrowhead-jazz-band-with-bejamin-cousins-kay-lewis-%26-herman-lebeaux/209446/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-26-b3c57d1",

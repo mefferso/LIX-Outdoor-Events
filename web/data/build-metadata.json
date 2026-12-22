@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T18:34:07-06:00",
+  "generated_at": "2026-12-22T07:58:33-06:00",
   "event_count": 4,
   "manual_event_count": 0,
   "automated_event_count": 4,
-  "automated_candidate_count": 5,
-  "collection_window_start": "2026-12-21",
-  "collection_window_end": "2026-12-28",
+  "automated_candidate_count": 6,
+  "collection_window_start": "2026-12-22",
+  "collection_window_end": "2026-12-29",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 29,
       "discovered": 54,
-      "accepted": 2,
+      "accepted": 4,
       "error": null
     },
     {
@@ -35,8 +35,8 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 192,
-      "discovered": 24,
+      "detail_links": 13,
+      "discovered": 12,
       "accepted": 0,
       "error": null
     },
@@ -135,9 +135,9 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 117,
+      "detail_links": 115,
       "discovered": 40,
-      "accepted": 2,
+      "accepted": 1,
       "error": null
     },
     {
