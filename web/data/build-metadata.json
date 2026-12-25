@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:53:09-06:00",
+  "generated_at": "2026-12-24T23:58:10-06:00",
   "event_count": 6,
   "manual_event_count": 0,
   "automated_event_count": 6,
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 49,
-      "discovered": 49,
+      "detail_links": 50,
+      "discovered": 50,
       "accepted": 0,
       "error": null
     }
