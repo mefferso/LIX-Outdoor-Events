@@ -114,6 +114,33 @@
     "source_url": "https://www.coastalmississippi.com/holiday/events/"
   },
   {
+    "id": "drum-circle-with-wesley-phillips-and-spirit-of-the-drums-2026-12-26-841e19f",
+    "name": "Drum Circle with Wesley Phillips and Spirit of the Drums",
+    "dates": [
+      "2026-12-26"
+    ],
+    "start": "2026-12-26T00:00:00-06:00",
+    "end": "2026-12-26T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 29.956142,
+    "longitude": -90.073393,
+    "venue": "The New Orleans Jazz National Historical Park",
+    "address": "New Orleans",
+    "city": "New Orleans",
+    "state": "",
+    "parish_county": "Orleans Parish",
+    "idss_area": "New Orleans Metro",
+    "category": "other",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "major",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "NewOrleans.com",
+    "source_url": "https://www.neworleans.com/event/drum-circle-with-wesley-phillips-and-spirit-of-the-drums/209460/"
+  },
+  {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2026-12-26-b3c57d1",
     "name": "Red Stick Farmers Market at Main Street Market in Downtown Baton Rouge",
     "dates": [

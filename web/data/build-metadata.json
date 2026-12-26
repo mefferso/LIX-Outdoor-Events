@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T23:51:19-06:00",
-  "event_count": 4,
+  "generated_at": "2026-12-26T06:59:57-06:00",
+  "event_count": 5,
   "manual_event_count": 0,
-  "automated_event_count": 4,
-  "automated_candidate_count": 5,
-  "collection_window_start": "2026-12-25",
-  "collection_window_end": "2027-01-01",
+  "automated_event_count": 5,
+  "automated_candidate_count": 7,
+  "collection_window_start": "2026-12-26",
+  "collection_window_end": "2027-01-02",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 30,
       "discovered": 55,
-      "accepted": 2,
+      "accepted": 4,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 169,
+      "detail_links": 163,
       "discovered": 26,
       "accepted": 1,
       "error": null
