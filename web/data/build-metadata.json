@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T23:43:13-06:00",
-  "event_count": 5,
+  "generated_at": "2026-12-27T07:14:30-06:00",
+  "event_count": 4,
   "manual_event_count": 0,
-  "automated_event_count": 5,
-  "automated_candidate_count": 7,
-  "collection_window_start": "2026-12-26",
-  "collection_window_end": "2027-01-02",
+  "automated_event_count": 4,
+  "automated_candidate_count": 5,
+  "collection_window_start": "2026-12-27",
+  "collection_window_end": "2027-01-03",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 30,
       "discovered": 55,
-      "accepted": 4,
+      "accepted": 2,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 169,
+      "detail_links": 167,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 159,
+      "detail_links": 152,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 49,
-      "discovered": 49,
+      "detail_links": 53,
+      "discovered": 53,
       "accepted": 0,
       "error": null
     }
