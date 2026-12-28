@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T00:28:53-06:00",
-  "event_count": 3,
+  "generated_at": "2026-12-28T16:26:36-06:00",
+  "event_count": 4,
   "manual_event_count": 0,
-  "automated_event_count": 3,
-  "automated_candidate_count": 3,
+  "automated_event_count": 4,
+  "automated_candidate_count": 5,
   "collection_window_start": "2026-12-28",
   "collection_window_end": "2027-01-04",
   "timezone": "America/Chicago",
@@ -13,19 +13,19 @@
     {
       "key": "neworleans",
       "name": "NewOrleans.com",
-      "success": false,
-      "health": "failed",
-      "detail_links": 0,
-      "discovered": 0,
-      "accepted": 0,
-      "error": "fetch failed for https://www.neworleans.com/events/: HTTP Error 403: Forbidden"
+      "success": true,
+      "health": "healthy",
+      "detail_links": 28,
+      "discovered": 53,
+      "accepted": 2,
+      "error": null
     },
     {
       "key": "visitbatonrouge",
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 167,
+      "detail_links": 166,
       "discovered": 26,
       "accepted": 1,
       "error": null
@@ -33,20 +33,20 @@
     {
       "key": "northshore",
       "name": "Louisiana Northshore",
-      "success": false,
-      "health": "failed",
-      "detail_links": 190,
-      "discovered": 0,
+      "success": true,
+      "health": "healthy",
+      "detail_links": 189,
+      "discovered": 24,
       "accepted": 0,
-      "error": "source returned zero events"
+      "error": null
     },
     {
       "key": "houma",
       "name": "Explore Houma",
       "success": true,
       "health": "healthy",
-      "detail_links": 9,
-      "discovered": 8,
+      "detail_links": 15,
+      "discovered": 14,
       "accepted": 0,
       "error": null
     },
@@ -115,7 +115,7 @@
       "name": "Downtown Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 3200,
+      "detail_links": 3201,
       "discovered": 19,
       "accepted": 1,
       "error": null
@@ -135,7 +135,7 @@
       "name": "Coastal Mississippi",
       "success": true,
       "health": "healthy",
-      "detail_links": 152,
+      "detail_links": 163,
       "discovered": 40,
       "accepted": 1,
       "error": null
@@ -143,18 +143,18 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": false,
-      "health": "failed",
-      "detail_links": 0,
-      "discovered": 0,
+      "success": true,
+      "health": "healthy",
+      "detail_links": 52,
+      "discovered": 52,
       "accepted": 0,
-      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 401: Unauthorized"
+      "error": null
     }
   ],
   "source_health": {
-    "healthy": 11,
+    "healthy": 14,
     "degraded": 0,
-    "failed": 3,
+    "failed": 0,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
