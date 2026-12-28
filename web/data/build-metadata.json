@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T16:15:06-06:00",
-  "event_count": 4,
+  "generated_at": "2026-12-28T00:28:53-06:00",
+  "event_count": 3,
   "manual_event_count": 0,
-  "automated_event_count": 4,
-  "automated_candidate_count": 5,
-  "collection_window_start": "2026-12-27",
-  "collection_window_end": "2027-01-03",
+  "automated_event_count": 3,
+  "automated_candidate_count": 3,
+  "collection_window_start": "2026-12-28",
+  "collection_window_end": "2027-01-04",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -13,12 +13,12 @@
     {
       "key": "neworleans",
       "name": "NewOrleans.com",
-      "success": true,
-      "health": "healthy",
-      "detail_links": 30,
-      "discovered": 55,
-      "accepted": 2,
-      "error": null
+      "success": false,
+      "health": "failed",
+      "detail_links": 0,
+      "discovered": 0,
+      "accepted": 0,
+      "error": "fetch failed for https://www.neworleans.com/events/: HTTP Error 403: Forbidden"
     },
     {
       "key": "visitbatonrouge",
@@ -33,12 +33,12 @@
     {
       "key": "northshore",
       "name": "Louisiana Northshore",
-      "success": true,
-      "health": "healthy",
+      "success": false,
+      "health": "failed",
       "detail_links": 190,
-      "discovered": 27,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "source returned zero events"
     },
     {
       "key": "houma",
@@ -143,18 +143,18 @@
     {
       "key": "sunherald_events",
       "name": "Sun Herald Events",
-      "success": true,
-      "health": "healthy",
-      "detail_links": 52,
-      "discovered": 52,
+      "success": false,
+      "health": "failed",
+      "detail_links": 0,
+      "discovered": 0,
       "accepted": 0,
-      "error": null
+      "error": "fetch failed for https://r.jina.ai/https://www.sunherald.com/events/: HTTP Error 401: Unauthorized"
     }
   ],
   "source_health": {
-    "healthy": 14,
+    "healthy": 11,
     "degraded": 0,
-    "failed": 0,
+    "failed": 3,
     "total": 14
   },
   "notes": "Automated source collection is merged with a curated safety-net file. If an individual source fails, its still-in-window last-known-good events are retained while source health remains failed. Unknown indoor/outdoor events and points outside the LIX CWA are excluded."
