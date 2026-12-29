@@ -1119,11 +1119,22 @@ def normalize_schema_event(obj: dict[str, Any], source: dict[str, Any]) -> dict[
         "_source_key": source["key"],
     }
 
-def event_dates(start: datetime, end: datetime | None) -> list[str]:
+def event_dates(start: datetime, end: datetime | None,
+                window_start: date | None = None, window_end: date | None = None,
+                all_day: bool = False) -> list[str]:
+    """Return local occurrence dates within the requested collection window.
+
+    Date-only ends are inclusive; a timed interval ending exactly at midnight
+    does not imply a separate occurrence on the following calendar day.
+    """
     final = (end or start).date()
-    current = start.date()
+    if end and not all_day and end > start and end == end.replace(hour=0, minute=0, second=0, microsecond=0):
+        final -= timedelta(days=1)
+    current = max(start.date(), window_start) if window_start else start.date()
+    if window_end:
+        final = min(final, window_end)
     dates: list[str] = []
-    while current <= final and len(dates) < 31:
+    while current <= final:
         dates.append(current.isoformat())
         current += timedelta(days=1)
     return dates
@@ -1131,11 +1142,9 @@ def event_dates(start: datetime, end: datetime | None) -> list[str]:
 def in_window(event: dict[str, Any], window_start: date, window_end: date) -> bool:
     start = parse_dt(event.get("start"))
     end = parse_dt(event.get("end")) or start
-    if not start:
+    if not start or end < start:
         return False
-    if end < start:
-        return False
-    return start.date() <= window_end and end.date() >= window_start
+    return bool(event_dates(start, end, window_start, window_end, bool(event.get("all_day", len(str(event.get("start", ""))) == 10))))
 
 def contains_term(text: str, term: str) -> bool:
     return re.search(r"(?<!\w)" + re.escape(term.lower()) + r"(?!\w)", text.lower()) is not None
@@ -1326,13 +1335,14 @@ def is_duplicate(candidate: dict[str, Any], existing: dict[str, Any]) -> bool:
         return False
     return haversine_miles(candidate, existing) <= 1.5
 
-def finalize(event: dict[str, Any]) -> dict[str, Any]:
+def finalize(event: dict[str, Any], window_start: date | None = None,
+             window_end: date | None = None) -> dict[str, Any]:
     start = parse_dt(event.get("start"))
     end = parse_dt(event.get("end"))
     assert start is not None
-    event["dates"] = event_dates(start, end)
-    stable = f'{normalized_name(event["name"])}|{event["dates"][0]}|{round(float(event["latitude"]), 3)}|{round(float(event["longitude"]), 3)}'
-    event["id"] = f'{slugify(event["name"])}-{event["dates"][0]}-{hashlib.sha1(stable.encode()).hexdigest()[:7]}'
+    event["dates"] = event_dates(start, end, window_start, window_end, bool(event.get("all_day", len(str(event.get("start", ""))) == 10)))
+    stable = f'{normalized_name(event["name"])}|{start.date().isoformat()}|{round(float(event["latitude"]), 3)}|{round(float(event["longitude"]), 3)}'
+    event["id"] = f'{slugify(event["name"])}-{start.date().isoformat()}-{hashlib.sha1(stable.encode()).hexdigest()[:7]}'
     event.setdefault("weather_exposure_notes", "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.")
     derive_operational_context(event)
     event.setdefault("origin", "automated")
@@ -1365,8 +1375,44 @@ def manual_in_window(window_start: date, window_end: date, boundary: dict[str, A
                 continue
         except (KeyError, TypeError, ValueError):
             continue
-        output.append(event)
+        dates = [d for d in event.get("dates", [])
+                 if window_start.isoformat() <= d <= window_end.isoformat()]
+        if dates:
+            output.append(dict(event, dates=dates))
     return output
+
+def merge_events(accepted_auto: list[dict[str, Any]],
+                 manual_events: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Normally prefer automatic records; explicit curator corrections replace
+    a named source series for one season, not unrelated events or future years.
+    """
+    replacements = [e["replaces_automated"] for e in manual_events
+                    if e.get("replaces_automated")]
+    def replaced(event):
+        start = parse_dt(event.get("start"))
+        return start and any(
+            event.get("source_url") == r.get("source_url")
+            and start.date().isoformat() == r.get("start_date")
+            for r in replacements
+        )
+    merged = []
+    for event in sorted(accepted_auto, key=lambda e: (e["dates"][0], e["name"].lower())):
+        if replaced(event) or any(is_duplicate(event, current) for current in merged):
+            continue
+        merged.append(event)
+    for event in manual_events:
+        manual = dict(event)
+        correction = manual.pop("replaces_automated", None)
+        manual["origin"] = "manual"
+        derive_operational_context(manual)
+        if correction:
+            # Prefer precise organizer occurrences to overlapping coarse feed
+            # copies. Never discard other curated dates.
+            merged = [e for e in merged if e.get("origin") == "manual"
+                      or not is_duplicate(manual, e)]
+        if not any(is_duplicate(manual, current) for current in merged):
+            merged.append(manual)
+    return sorted(merged, key=lambda e: (e["dates"][0], e.get("start") or "", e["name"].lower()))
 
 def retain_failed_source_events(
     accepted_auto: list[dict[str, Any]],
@@ -1396,7 +1442,7 @@ def retain_failed_source_events(
             continue
         if any(is_duplicate(event, current) for current in accepted_auto):
             continue
-        accepted_auto.append(dict(event))
+        accepted_auto.append(dict(event, dates=[d for d in dates if start_key <= d <= end_key]))
         retained += 1
     return retained
 
@@ -1442,7 +1488,7 @@ def main() -> int:
             if not is_idss_relevant(event):
                 continue
 
-            accepted_auto.append(finalize(event))
+            accepted_auto.append(finalize(event, window_start, window_end))
             status.accepted += 1
         results.append(status)
         print(f'[source:{status.key}] success={status.success} detail_links={status.detail_links} discovered={status.discovered} accepted={status.accepted} error={status.error or "-"}')
@@ -1458,24 +1504,7 @@ def main() -> int:
     if retained_failed:
         print(f"[fallback] retained {retained_failed} last-known-good event(s) from failed source(s)")
 
-    # Automated records are authoritative when available. Manual records are
-    # fallback/override safety-net entries and are retired automatically when
-    # the same event is collected successfully.
-    merged: list[dict[str, Any]] = []
-    for event in sorted(accepted_auto, key=lambda e: (e["dates"][0], e["name"].lower())):
-        if any(is_duplicate(event, current) for current in merged):
-            continue
-        merged.append(event)
-
-    for event in manual_in_window(window_start, window_end, boundary):
-        manual = dict(event)
-        manual["origin"] = "manual"
-        derive_operational_context(manual)
-        if any(is_duplicate(manual, current) for current in merged):
-            continue
-        merged.append(manual)
-
-    merged.sort(key=lambda e: (e["dates"][0] if e.get("dates") else "9999-99-99", e.get("start") or "", e["name"].lower()))
+    merged = merge_events(accepted_auto, manual_in_window(window_start, window_end, boundary))
 
     # Protect against a parser collapse that still returns successful HTTP
     # responses. A severe automated-yield drop preserves the last-good data.
