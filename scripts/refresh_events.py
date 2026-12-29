@@ -1414,6 +1414,12 @@ def merge_events(accepted_auto: list[dict[str, Any]],
             merged.append(manual)
     return sorted(merged, key=lambda e: (e["dates"][0], e.get("start") or "", e["name"].lower()))
 
+def is_calendar_index_url(url: str) -> bool:
+    """A calendar endpoint, including nested paths, is not an event detail."""
+    parts = urlparse(url).path.lower().strip("/").split("/")
+    return parts[-1] in {"event", "events", "calendar"}
+
+
 def retain_failed_source_events(
     accepted_auto: list[dict[str, Any]],
     results: list[SourceResult],
@@ -1430,12 +1436,22 @@ def retain_failed_source_events(
     if not failed_names:
         return 0
 
+    enhanced_names = {
+        src["name"] for src in load_json(SOURCE_CONFIG, {"sources": []})["sources"]
+        if src.get("collector") == "enhanced_listing"
+    }
     previous = load_json(OUTPUT_EVENTS, [])
     start_key = window_start.isoformat()
     end_key = window_end.isoformat()
     retained = 0
     for event in previous:
         if event.get("source_name") not in failed_names:
+            continue
+        # Do not reintroduce a known class of invalid calendar records during
+        # a source outage. Dedicated schedule collectors may legitimately cite
+        # a calendar URL, so this applies only to enhanced detail collectors.
+        if (event.get("source_name") in enhanced_names
+                and is_calendar_index_url(event.get("source_url") or "")):
             continue
         dates = [str(d) for d in event.get("dates", [])]
         if not any(start_key <= d <= end_key for d in dates):

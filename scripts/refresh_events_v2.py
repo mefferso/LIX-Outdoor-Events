@@ -20,8 +20,11 @@ MONTHS = {
 }
 
 class VisibleTextParser(HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, ignore_chrome: bool = False) -> None:
         super().__init__()
+        self._ignored_tags = {"script", "style", "noscript"}
+        if ignore_chrome:
+            self._ignored_tags.update({"header", "nav", "footer"})
         self.parts: list[str] = []
         self.links: list[tuple[str, str]] = []
         self._href: str | None = None
@@ -30,7 +33,7 @@ class VisibleTextParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
-        if tag in {"script", "style", "noscript"}:
+        if tag in self._ignored_tags:
             self._skip += 1
             return
         if tag == "a":
@@ -41,7 +44,7 @@ class VisibleTextParser(HTMLParser):
 
     def handle_endtag(self, tag):
         tag = tag.lower()
-        if tag in {"script", "style", "noscript"} and self._skip:
+        if tag in self._ignored_tags and self._skip:
             self._skip -= 1
             return
         if tag == "a" and self._href:
@@ -160,7 +163,9 @@ def infer_address(lines: list[str]):
 
 
 def parse_generic_event_detail(html_text: str, detail_url: str):
-    parser = VisibleTextParser()
+    if legacy.is_calendar_index_url(detail_url):
+        return None
+    parser = VisibleTextParser(ignore_chrome=True)
     parser.feed(html_text)
     lines = [legacy.clean_text(x) for x in parser.text.splitlines() if legacy.clean_text(x)]
     if not lines:
@@ -180,6 +185,9 @@ def parse_generic_event_detail(html_text: str, detail_url: str):
         return None
 
     joined = "\n".join(lines)
+    # A calendar's search/filter period is not an event date range.
+    if re.search(r"your\s+search\s+results\s+for\s+events\s+starting\s+from", joined, re.I):
+        return None
     start, end = parse_date_range(joined)
     if not start:
         return None
@@ -201,6 +209,11 @@ def parse_generic_event_detail(html_text: str, detail_url: str):
                 break
         if venue:
             break
+
+    # Do not geocode a generic landing page to a city merely because the
+    # site's contact/footer text includes a city and state.
+    if not venue and not address:
+        return None
 
     # Keep enough descriptive text for outdoor / IDSS classification.
     description = " ".join(lines[:160])[:5000]
@@ -230,7 +243,7 @@ def markdown_links(text: str, base_url: str):
 
 def is_event_detail_url(url: str, source: dict):
     path = urlparse(url).path.lower()
-    if path.rstrip("/") in {"/event", "/events"}:
+    if legacy.is_calendar_index_url(url):
         return False
     generic_slugs = {
         "this-weekend", "annual-events", "annual-events-festivals", "festivals",
