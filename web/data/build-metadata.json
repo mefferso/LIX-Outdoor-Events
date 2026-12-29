@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T16:26:36-06:00",
-  "event_count": 4,
-  "manual_event_count": 0,
-  "automated_event_count": 4,
+  "generated_at": "2026-12-28T19:05:17-06:00",
+  "event_count": 9,
+  "manual_event_count": 6,
+  "automated_event_count": 3,
   "automated_candidate_count": 5,
   "collection_window_start": "2026-12-28",
   "collection_window_end": "2027-01-04",
