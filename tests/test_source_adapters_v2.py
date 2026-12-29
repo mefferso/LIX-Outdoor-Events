@@ -26,6 +26,38 @@ class SourceAdaptersV2Tests(unittest.TestCase):
         self.assertEqual(event["endDate"], "2026-10-04")
         self.assertEqual(event["location"]["address"]["addressRegion"], "LA")
 
+    def test_nested_calendar_index_is_not_event_detail(self):
+        source = {"detail_path_tokens": ["/events/", "/event/"]}
+        for path in ("/holiday/events/", "/holiday/events?date=2026-12-10",
+                     "/discover-downtown/events/", "/events/"):
+            with self.subTest(path=path):
+                self.assertFalse(v2.is_event_detail_url("https://example.com" + path, source))
+        self.assertTrue(v2.is_event_detail_url(
+            "https://example.com/discover-downtown/events/winter-fair/", source))
+
+    def test_calendar_search_window_is_not_event_duration(self):
+        # Minimal reproduction of Coastal Mississippi's actual landing page.
+        html = """
+        <h1>Find your holiday memories</h1>
+        <p>Holiday festivals, outdoor celebrations and golf.</p>
+        <p>Your search results for events starting from</p>
+        <p>December 10, 2026 to December 10, 2027</p>
+        <p>Location: Biloxi Visitor Center</p>
+        <footer>PO Box 8005 | Biloxi, MS 39535</footer>
+        """
+        for path in ("/holiday/events/", "/events/holiday-guide/"):
+            with self.subTest(path=path):
+                self.assertIsNone(v2.parse_generic_event_detail(html, "https://example.com" + path))
+
+    def test_generic_detail_rejects_footer_only_location(self):
+        html = """
+        <h1>Winter golf festival</h1>
+        <p>December 30, 2026</p>
+        <p>Outdoor festival</p>
+        <footer>247 Florida St, Baton Rouge, LA 70801</footer>
+        """
+        self.assertIsNone(v2.parse_generic_event_detail(html, "https://example.com/events/winter/"))
+
     def test_tangipahoa_static_page_parser(self):
         html = """
         <html><body>

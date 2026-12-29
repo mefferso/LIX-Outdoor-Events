@@ -73,6 +73,27 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(len(accepted), 1)
         self.assertEqual(accepted[0]["name"], "LSU Football vs Test")
 
+    def test_failed_enhanced_source_does_not_retain_calendar_index(self):
+        from datetime import date
+        from unittest.mock import patch
+        previous = [
+            {"id": "false-calendar", "name": "Find your holiday memories",
+             "dates": ["2026-12-29"], "source_name": "Coastal Mississippi",
+             "source_url": "https://www.coastalmississippi.com/holiday/events/"},
+            {"id": "real-event", "name": "Actual Winter Fair",
+             "dates": ["2026-12-29"], "source_name": "Coastal Mississippi",
+             "source_url": "https://www.coastalmississippi.com/events/winter-fair/",
+             "latitude": 30.4, "longitude": -88.9},
+        ]
+        original = mod.load_json
+        with patch.object(mod, "load_json", side_effect=lambda path, default:
+                          previous if path == mod.OUTPUT_EVENTS else original(path, default)):
+            accepted = []
+            mod.retain_failed_source_events(
+                accepted, [mod.SourceResult("coastal_mississippi", "Coastal Mississippi", False)],
+                date(2026, 12, 29), date(2027, 1, 5))
+        self.assertEqual([x["id"] for x in accepted], ["real-event"])
+
     def test_valid_multiday_event_keeps_dates(self):
         event = mod.finalize({
             "name": "Outdoor Festival", "start": "2026-10-03", "end": "2026-10-04",

@@ -44,3 +44,16 @@ provides the concert and midnight fireworks separately. The representative
 riverfront park pin is based on the [park location](https://en.wikipedia.org/wiki/Woldenberg_Park_%28New_Orleans%29)
 and [official venue address](https://audubonnatureinstitute.org/goldring-woldenberg-riverfront-park);
 it is not a stage or fireworks launch location.
+
+
+### Enhanced event-detail validation
+
+Tourism-calendar index URLs (including nested paths ending in `/events/`)
+are not individual event-detail pages. For enhanced HTML fallback parsing,
+calendar query date ranges are not event dates; navigation, header and footer
+text is excluded, and a venue or street address is required. A city in a
+tourism office's footer is not a venue. Structured event records and dedicated
+schedule adapters are not switched to this generic fallback requirement.
+Previously published enhanced-source calendar-index records are not retained
+on source failure. Valid seasonal and multi-day events are still clipped to the
+display window rather than rejected by duration.
