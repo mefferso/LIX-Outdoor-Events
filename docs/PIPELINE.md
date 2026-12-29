@@ -23,3 +23,24 @@ Each source is isolated. A failed source is logged and the rest continue. If eve
 Prefer sources with event-detail pages containing `schema.org/Event` JSON-LD. Add the listing URL to `config/sources.json`. For a new source, start with a small `max_detail_pages`, manually inspect accepted events, then increase coverage.
 
 Unknown indoor/outdoor events are excluded rather than guessed into the map.
+
+### Multi-day events and organizer corrections
+
+Automatic date lists are clipped to the current eight-day Central-time window;
+event IDs still use the original start date. Date-only ends are inclusive;
+timed intervals ending at midnight do not create a second all-day occurrence.
+A source's continuous range does not establish daily opening hours or closures.
+
+The manual safety net normally yields to duplicate automatic records. When an
+organizer's actual daily schedule corrects a coarse series, a manual occurrence
+may specify `replaces_automated` with the exact original `source_url` and
+`start_date` (local YYYY-MM-DD). This suppresses that source's original series
+while an applicable correction is in the display window. Use explicit per-day
+records, omit closed dates, and preserve actual local start/end times. This
+does not suppress the next year's series. The 2026–27 City Park correction is
+based on the [organizer's hours and closures](https://celebrationintheoaks.com/).
+New Orleans Eve's [official schedule](https://www.crescentcitycountdown.com/schedule.html)
+provides the concert and midnight fireworks separately. The representative
+riverfront park pin is based on the [park location](https://en.wikipedia.org/wiki/Woldenberg_Park_%28New_Orleans%29)
+and [official venue address](https://audubonnatureinstitute.org/goldring-woldenberg-riverfront-park);
+it is not a stage or fireworks launch location.

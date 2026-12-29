@@ -80,6 +80,61 @@ class PipelineTests(unittest.TestCase):
         })
         self.assertEqual(event["dates"], ["2026-10-03", "2026-10-04"])
 
+    def test_long_event_dates_are_clipped_to_display_window_with_stable_id(self):
+        from datetime import date
+        source = {"name": "Outdoor Festival", "start": "2026-11-27",
+                  "end": "2027-01-01", "all_day": True,
+                  "latitude": 30.0, "longitude": -90.0}
+        a = mod.finalize(dict(source), date(2026, 12, 28), date(2027, 1, 4))
+        b = mod.finalize(dict(source), date(2026, 12, 29), date(2027, 1, 5))
+        self.assertEqual(a["dates"], ["2026-12-28", "2026-12-29", "2026-12-30",
+                                     "2026-12-31", "2027-01-01"])
+        self.assertEqual(b["dates"], a["dates"][1:])
+        self.assertEqual(a["id"], b["id"])
+
+    def test_manual_series_correction_replaces_coarse_record_not_other_years(self):
+        from datetime import date
+        broad = {"name": "Celebration in the Oaks", "start": "2026-11-27",
+                 "end": "2027-01-01", "latitude": 29.9934, "longitude": -90.0982,
+                 "source_url": "https://test.example/cito", "dates": ["2026-12-31"]}
+        later = dict(broad, start="2027-11-27")
+        manual = dict(broad, start="2026-12-29T18:00:00-06:00",
+                      end="2026-12-29T22:00:00-06:00", dates=["2026-12-29"],
+                      replaces_automated={"source_url": broad["source_url"],
+                                          "start_date": "2026-11-27"})
+        merged = mod.merge_events([broad, later], [manual])
+        self.assertEqual(len(merged), 2)
+        self.assertNotIn(broad, merged)
+        self.assertIn(later, merged)
+        self.assertEqual([e["dates"] for e in merged if e.get("origin") == "manual"],
+                         [["2026-12-29"]])
+        self.assertTrue(all("replaces_automated" not in e for e in merged))
+
+    def test_midnight_timed_event_dates_do_not_add_next_morning(self):
+        from datetime import date
+        event = mod.finalize({"name": "Concert", "start": "2026-12-31T21:00:00-06:00",
+                              "end": "2027-01-01T00:00:00-06:00",
+                              "latitude": 30, "longitude": -90},
+                             date(2026, 12, 28), date(2027, 1, 4))
+        self.assertEqual(event["dates"], ["2026-12-31"])
+
+    def test_manual_holiday_records_exact_days_and_midnight(self):
+        from datetime import date
+        events = mod.manual_in_window(date(2026, 12, 29), date(2027, 1, 5),
+                                      mod.load_json(mod.BOUNDARY_CACHE, {}))
+        park = [e for e in events if e["name"] == "Celebration in the Oaks"]
+        self.assertEqual(sorted(d for e in park for d in e["dates"]),
+                         ["2026-12-29", "2026-12-30", "2027-01-01"])
+        self.assertEqual([e["start"] for e in park if "2027-01-01" in e["dates"]],
+                         ["2027-01-01T17:00:00-06:00"])
+        nye = [e for e in events if e["name"] == "New Orleans Eve Concert"]
+        self.assertEqual(len(nye), 1)
+        self.assertEqual(nye[0]["end"], "2027-01-01T00:00:00-06:00")
+        fireworks = [e for e in events if e["name"] == "New Orleans Eve Midnight Fireworks"]
+        self.assertEqual(len(fireworks), 1)
+        self.assertEqual(fireworks[0]["start"], "2027-01-01T00:00:00-06:00")
+        self.assertIsNone(fireworks[0]["end"])
+
     def test_extract_jsonld_event(self):
         text = """<html><script type="application/ld+json">
         {"@context":"https://schema.org","@type":"Event","name":"Test Fest","startDate":"2026-09-26T12:00:00-05:00"}

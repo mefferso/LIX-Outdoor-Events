@@ -130,5 +130,165 @@
     "weather_exposure_notes": "Major outdoor stadium event with substantial pregame and postgame pedestrian and traffic exposure.",
     "source_name": "LSU Athletics",
     "source_url": "https://lsusports.net/sports/fb/schedule"
+  },
+  {
+    "name": "Celebration in the Oaks",
+    "all_day": false,
+    "latitude": 29.9934,
+    "longitude": -90.0982,
+    "venue": "New Orleans City Park",
+    "address": "1 Palm Dr, New Orleans, LA 70124",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
+    "weather_exposure_notes": "Outdoor holiday light tours. Closed Dec. 31; exact daily schedule from organizer.",
+    "source_name": "Celebration in the Oaks / City Park",
+    "source_url": "https://celebrationintheoaks.com/",
+    "replaces_automated": {
+      "source_url": "https://www.neworleans.com/event/celebration-in-the-oaks/3721/",
+      "start_date": "2026-11-27"
+    },
+    "id": "celebration-in-the-oaks-curated-2026-12-28",
+    "dates": [
+      "2026-12-28"
+    ],
+    "start": "2026-12-28T18:00:00-06:00",
+    "end": "2026-12-28T22:00:00-06:00"
+  },
+  {
+    "name": "Celebration in the Oaks",
+    "all_day": false,
+    "latitude": 29.9934,
+    "longitude": -90.0982,
+    "venue": "New Orleans City Park",
+    "address": "1 Palm Dr, New Orleans, LA 70124",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
+    "weather_exposure_notes": "Outdoor holiday light tours. Closed Dec. 31; exact daily schedule from organizer.",
+    "source_name": "Celebration in the Oaks / City Park",
+    "source_url": "https://celebrationintheoaks.com/",
+    "replaces_automated": {
+      "source_url": "https://www.neworleans.com/event/celebration-in-the-oaks/3721/",
+      "start_date": "2026-11-27"
+    },
+    "id": "celebration-in-the-oaks-curated-2026-12-29",
+    "dates": [
+      "2026-12-29"
+    ],
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T22:00:00-06:00"
+  },
+  {
+    "name": "Celebration in the Oaks",
+    "all_day": false,
+    "latitude": 29.9934,
+    "longitude": -90.0982,
+    "venue": "New Orleans City Park",
+    "address": "1 Palm Dr, New Orleans, LA 70124",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
+    "weather_exposure_notes": "Outdoor holiday light tours. Closed Dec. 31; exact daily schedule from organizer.",
+    "source_name": "Celebration in the Oaks / City Park",
+    "source_url": "https://celebrationintheoaks.com/",
+    "replaces_automated": {
+      "source_url": "https://www.neworleans.com/event/celebration-in-the-oaks/3721/",
+      "start_date": "2026-11-27"
+    },
+    "id": "celebration-in-the-oaks-curated-2026-12-30",
+    "dates": [
+      "2026-12-30"
+    ],
+    "start": "2026-12-30T18:00:00-06:00",
+    "end": "2026-12-30T22:00:00-06:00"
+  },
+  {
+    "name": "Celebration in the Oaks",
+    "all_day": false,
+    "latitude": 29.9934,
+    "longitude": -90.0982,
+    "venue": "New Orleans City Park",
+    "address": "1 Palm Dr, New Orleans, LA 70124",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "moderate",
+    "location_confidence": 0.99,
+    "outdoor_confidence": 0.99,
+    "weather_exposure_notes": "Outdoor holiday light tours. Closed Dec. 31; exact daily schedule from organizer.",
+    "source_name": "Celebration in the Oaks / City Park",
+    "source_url": "https://celebrationintheoaks.com/",
+    "replaces_automated": {
+      "source_url": "https://www.neworleans.com/event/celebration-in-the-oaks/3721/",
+      "start_date": "2026-11-27"
+    },
+    "id": "celebration-in-the-oaks-curated-2027-01-01",
+    "dates": [
+      "2027-01-01"
+    ],
+    "start": "2027-01-01T17:00:00-06:00",
+    "end": "2027-01-01T22:00:00-06:00"
+  },
+  {
+    "all_day": false,
+    "latitude": 29.9533,
+    "longitude": -90.063,
+    "venue": "Goldring Woldenberg Riverfront Park",
+    "address": "1 Canal Street, New Orleans, LA 70130",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "major",
+    "location_confidence": 0.95,
+    "outdoor_confidence": 0.99,
+    "source_name": "Crescent City Countdown / French Quarter Festivals",
+    "source_url": "https://www.crescentcitycountdown.com/schedule.html",
+    "id": "new-orleans-eve-concert-2026-12-31",
+    "name": "New Orleans Eve Concert",
+    "dates": [
+      "2026-12-31"
+    ],
+    "start": "2026-12-31T21:00:00-06:00",
+    "end": "2027-01-01T00:00:00-06:00",
+    "weather_exposure_notes": "Outdoor riverfront concert followed by midnight fireworks. Map pin represents the park, not an exact stage location."
+  },
+  {
+    "all_day": false,
+    "latitude": 29.9533,
+    "longitude": -90.063,
+    "venue": "Goldring Woldenberg Riverfront Park",
+    "address": "1 Canal Street, New Orleans, LA 70130",
+    "city": "New Orleans",
+    "state": "LA",
+    "category": "festival",
+    "outdoor_status": "outdoor",
+    "importance": "major",
+    "location_confidence": 0.95,
+    "outdoor_confidence": 0.99,
+    "source_name": "Crescent City Countdown / French Quarter Festivals",
+    "source_url": "https://www.crescentcitycountdown.com/schedule.html",
+    "id": "new-orleans-eve-fireworks-2027-01-01",
+    "name": "New Orleans Eve Midnight Fireworks",
+    "dates": [
+      "2027-01-01"
+    ],
+    "start": "2027-01-01T00:00:00-06:00",
+    "end": null,
+    "weather_exposure_notes": "Midnight fireworks visible from both banks of the downtown riverfront; exact end time not published. Map pin represents the park, not a launch site."
   }
 ]
