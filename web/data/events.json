@@ -1,39 +1,5 @@
 [
   {
-    "id": "find-your-holiday-memories-2026-12-10-9da29d6",
-    "name": "Find your holiday memories",
-    "dates": [
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03",
-      "2027-01-04",
-      "2027-01-05"
-    ],
-    "start": "2026-12-10T00:00:00-06:00",
-    "end": "2027-12-10T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 30.400763,
-    "longitude": -88.889382,
-    "venue": "Location not listed",
-    "address": "Biloxi, MS",
-    "city": "Biloxi",
-    "state": "MS",
-    "parish_county": "Harrison County",
-    "idss_area": "Mississippi Coast",
-    "category": "sports",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Coastal Mississippi",
-    "source_url": "https://www.coastalmississippi.com/holiday/events/"
-  },
-  {
     "id": "arrowhead-jazz-band-with-bejamin-cousins-kay-lewis-herman-lebeaux-2026-12-29-903a501",
     "name": "Arrowhead Jazz Band with Bejamin Cousins, Kay Lewis & Herman LeBeaux",
     "dates": [
@@ -115,33 +81,6 @@
     "idss_area": "New Orleans Metro"
   },
   {
-    "id": "michael-foster-project-at-the-queen-2026-12-31-ed6353d",
-    "name": "MICHAEL FOSTER PROJECT AT THE QUEEN",
-    "dates": [
-      "2026-12-31"
-    ],
-    "start": "2026-12-31T20:45:00-06:00",
-    "end": null,
-    "all_day": false,
-    "latitude": 30.449928,
-    "longitude": -91.167616,
-    "venue": "The Queen Baton Rouge, River Park Blvd, Baton Rouge, LA, USA",
-    "address": "Florida St. Baton Rouge, LA",
-    "city": "Florida St. Baton Rouge",
-    "state": "LA",
-    "parish_county": "",
-    "idss_area": "Baton Rouge Metro",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "moderate",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "Downtown Baton Rouge",
-    "source_url": "https://downtownbatonrouge.org/discover-downtown/events/michael-foster-project-at-the-queen"
-  },
-  {
     "all_day": false,
     "latitude": 29.9533,
     "longitude": -90.063,
@@ -221,6 +160,33 @@
     "origin": "manual",
     "parish_county": "Orleans Parish",
     "idss_area": "New Orleans Metro"
+  },
+  {
+    "id": "market-at-the-marina-2027-01-02-8470906",
+    "name": "Market at the Marina",
+    "dates": [
+      "2027-01-02"
+    ],
+    "start": "2027-01-02T06:00:00-06:00",
+    "end": "2027-01-02T12:00:00-06:00",
+    "all_day": false,
+    "latitude": 29.599342,
+    "longitude": -90.712148,
+    "venue": "Downtown Marina",
+    "address": "8228 Park Ave,, Houma, LA 70360",
+    "city": "Houma",
+    "state": "LA",
+    "parish_county": "Terrebonne Parish",
+    "idss_area": "Bayou Parishes",
+    "category": "coastal_marine",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "moderate",
+    "location_confidence": 0.72,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Explore Houma",
+    "source_url": "https://explorehouma.com/events/farmers-market/"
   },
   {
     "id": "red-stick-farmers-market-at-main-street-market-in-downtown-baton-rouge-2027-01-02-ebf52b8",
