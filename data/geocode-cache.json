@@ -558,5 +558,15 @@
     "latitude": 29.5993416,
     "longitude": -90.7121485,
     "display_name": "8228, Park Avenue, Houma, Terrebonne Parish, Louisiana, 70364, United States"
+  },
+  "ocean springs, ms": {
+    "latitude": 30.4112904,
+    "longitude": -88.8279165,
+    "display_name": "Ocean Springs, Jackson County, Mississippi, 39564, United States"
+  },
+  "baton rouge, la": {
+    "latitude": 30.4494155,
+    "longitude": -91.1869659,
+    "display_name": "Baton Rouge, East Baton Rouge Parish, Louisiana, United States"
   }
 }
