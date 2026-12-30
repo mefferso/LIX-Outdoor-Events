@@ -1,5 +1,32 @@
 [
   {
+    "id": "steve-pistorius-his-porch-pals-2026-12-30-ca9cd2a",
+    "name": "Steve Pistorius & His Porch Pals",
+    "dates": [
+      "2026-12-30"
+    ],
+    "start": "2026-12-30T00:00:00-06:00",
+    "end": "2026-12-30T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 29.956142,
+    "longitude": -90.073393,
+    "venue": "The New Orleans Jazz National Historical Park",
+    "address": "New Orleans",
+    "city": "New Orleans",
+    "state": "",
+    "parish_county": "Orleans Parish",
+    "idss_area": "New Orleans Metro",
+    "category": "other",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "major",
+    "location_confidence": 0.78,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "NewOrleans.com",
+    "source_url": "https://www.neworleans.com/event/steve-pistorius-%26-his-porch-pals/210017/"
+  },
+  {
     "name": "Celebration in the Oaks",
     "all_day": false,
     "latitude": 29.9934,
