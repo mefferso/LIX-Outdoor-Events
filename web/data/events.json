@@ -1,59 +1,5 @@
 [
   {
-    "id": "steve-pistorius-his-porch-pals-2026-12-30-ca9cd2a",
-    "name": "Steve Pistorius & His Porch Pals",
-    "dates": [
-      "2026-12-30"
-    ],
-    "start": "2026-12-30T00:00:00-06:00",
-    "end": "2026-12-30T00:00:00-06:00",
-    "all_day": true,
-    "latitude": 29.956142,
-    "longitude": -90.073393,
-    "venue": "The New Orleans Jazz National Historical Park",
-    "address": "New Orleans",
-    "city": "New Orleans",
-    "state": "",
-    "parish_county": "Orleans Parish",
-    "idss_area": "New Orleans Metro",
-    "category": "other",
-    "outdoor_status": "outdoor",
-    "origin": "automated",
-    "importance": "major",
-    "location_confidence": 0.78,
-    "outdoor_confidence": 0.78,
-    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
-    "source_name": "NewOrleans.com",
-    "source_url": "https://www.neworleans.com/event/steve-pistorius-%26-his-porch-pals/210017/"
-  },
-  {
-    "name": "Celebration in the Oaks",
-    "all_day": false,
-    "latitude": 29.9934,
-    "longitude": -90.0982,
-    "venue": "New Orleans City Park",
-    "address": "1 Palm Dr, New Orleans, LA 70124",
-    "city": "New Orleans",
-    "state": "LA",
-    "category": "festival",
-    "outdoor_status": "outdoor",
-    "importance": "moderate",
-    "location_confidence": 0.99,
-    "outdoor_confidence": 0.99,
-    "weather_exposure_notes": "Outdoor holiday light tours. Closed Dec. 31; exact daily schedule from organizer.",
-    "source_name": "Celebration in the Oaks / City Park",
-    "source_url": "https://celebrationintheoaks.com/",
-    "id": "celebration-in-the-oaks-curated-2026-12-30",
-    "dates": [
-      "2026-12-30"
-    ],
-    "start": "2026-12-30T18:00:00-06:00",
-    "end": "2026-12-30T22:00:00-06:00",
-    "origin": "manual",
-    "parish_county": "Orleans Parish",
-    "idss_area": "New Orleans Metro"
-  },
-  {
     "id": "michael-foster-project-at-the-queen-2026-12-31-848622a",
     "name": "MICHAEL FOSTER PROJECT AT THE QUEEN",
     "dates": [
@@ -106,6 +52,33 @@
     "origin": "manual",
     "parish_county": "Orleans Parish",
     "idss_area": "New Orleans Metro"
+  },
+  {
+    "id": "first-day-hike-at-fairview-riverside-state-park-2027-01-01-8131aa1",
+    "name": "First Day Hike at Fairview-Riverside State Park",
+    "dates": [
+      "2027-01-01"
+    ],
+    "start": "2027-01-01T00:00:00-06:00",
+    "end": "2027-01-01T00:00:00-06:00",
+    "all_day": true,
+    "latitude": 30.409078,
+    "longitude": -90.140353,
+    "venue": "Fairview-Riverside State Park",
+    "address": "119 Fairview Dr., Madisonville, LA 70447",
+    "city": "Madisonville",
+    "state": "LA",
+    "parish_county": "St. Tammany Parish",
+    "idss_area": "Northshore",
+    "category": "other",
+    "outdoor_status": "outdoor",
+    "origin": "automated",
+    "importance": "major",
+    "location_confidence": 0.96,
+    "outdoor_confidence": 0.78,
+    "weather_exposure_notes": "Outdoor or partially outdoor event retained for weather-sensitive operational awareness.",
+    "source_name": "Louisiana Northshore",
+    "source_url": "https://www.visitthenorthshore.com/event/first-day-hike-at-fairview-riverside-state-park/9721/"
   },
   {
     "all_day": false,

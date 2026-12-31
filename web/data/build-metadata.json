@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T13:30:03-06:00",
-  "event_count": 12,
-  "manual_event_count": 4,
+  "generated_at": "2026-12-31T00:19:03-06:00",
+  "event_count": 11,
+  "manual_event_count": 3,
   "automated_event_count": 8,
-  "automated_candidate_count": 11,
-  "collection_window_start": "2026-12-30",
-  "collection_window_end": "2027-01-06",
+  "automated_candidate_count": 10,
+  "collection_window_start": "2026-12-31",
+  "collection_window_end": "2027-01-07",
   "timezone": "America/Chicago",
   "boundary_source": "NOAA/NWS reference map FeatureServer",
   "pipeline_state": "automated-multi-source-v1",
@@ -17,7 +17,7 @@
       "health": "healthy",
       "detail_links": 28,
       "discovered": 53,
-      "accepted": 4,
+      "accepted": 2,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "name": "Visit Baton Rouge",
       "success": true,
       "health": "healthy",
-      "detail_links": 159,
+      "detail_links": 163,
       "discovered": 25,
       "accepted": 1,
       "error": null
@@ -35,9 +35,9 @@
       "name": "Louisiana Northshore",
       "success": true,
       "health": "healthy",
-      "detail_links": 190,
-      "discovered": 22,
-      "accepted": 0,
+      "detail_links": 189,
+      "discovered": 24,
+      "accepted": 1,
       "error": null
     },
     {
@@ -145,8 +145,8 @@
       "name": "Sun Herald Events",
       "success": true,
       "health": "healthy",
-      "detail_links": 53,
-      "discovered": 53,
+      "detail_links": 51,
+      "discovered": 51,
       "accepted": 0,
       "error": null
     }
