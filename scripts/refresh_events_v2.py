@@ -88,38 +88,51 @@ def parse_month_date(text: str, default_year: int | None = None):
 
 
 def parse_date_range(text: str):
-    # Common tourism-calendar forms:
-    #   "September 30, 2026 - October 4, 2026"
-    #   "Fri 02 Oct | 5:00pm"
+    # Resolve both endpoints before falling back to the current year. A year
+    # printed once at either end belongs to the entire abbreviated range.
+    months = (r"January|February|March|April|May|June|July|August|September|Sept|October|November|December|"
+              r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec")
     month_first = list(re.finditer(
-        r"\b(January|February|March|April|May|June|July|August|September|Sept|October|November|December|"
-        r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\.?\s+(\d{1,2})(?:,\s*(\d{4}))?",
-        text, re.I
+        rf"\b({months})\.?\s+(\d{{1,2}})(?!\d)(?:,?\s+(\d{{4}})\b)?",
+        text, re.I,
     ))
     if month_first:
-        first = parse_month_date(month_first[0].group(0))
-        second = parse_month_date(month_first[1].group(0), first.year if first else None) if len(month_first) > 1 else None
-        return first, second
-
-    day_first = list(re.finditer(
-        r"\b(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|Sept|October|November|December|"
-        r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b(?:\s+(\d{4}))?",
-        text, re.I
-    ))
-    if not day_first:
+        parts = [(MONTHS[m.group(1).lower()], int(m.group(2)),
+                  int(m.group(3)) if m.group(3) else None) for m in month_first[:2]]
+    else:
+        day_first = list(re.finditer(
+            rf"\b(\d{{1,2}})\s+({months})\b\.?(?:,?\s+(\d{{4}})\b)?",
+            text, re.I,
+        ))
+        parts = [(MONTHS[m.group(2).lower()], int(m.group(1)),
+                  int(m.group(3)) if m.group(3) else None) for m in day_first[:2]]
+    if not parts:
         return None, None
 
-    def build(match, year=None):
-        return datetime(
-            int(match.group(3) or year or legacy.now_local().year),
-            MONTHS[match.group(2).lower().rstrip(".")],
-            int(match.group(1)),
-            tzinfo=legacy.TZ,
-        )
+    m1, d1, y1 = parts[0]
+    try:
+        if len(parts) == 1:
+            return datetime(y1 or legacy.now_local().year, m1, d1, tzinfo=legacy.TZ), None
 
-    first = build(day_first[0])
-    second = build(day_first[1], first.year) if len(day_first) > 1 else None
-    return first, second
+        m2, d2, y2 = parts[1]
+        # Infer only the unambiguous Dec–Jan rollover; never rewrite two
+        # explicit years or manufacture a year-long interval from reversed dates.
+        rollover = m1 == 12 and m2 == 1
+        if y1 is None and y2 is None:
+            y1 = legacy.now_local().year
+            y2 = y1 + int(rollover)
+        elif y1 is None:
+            y1 = y2 - int(rollover)
+        elif y2 is None:
+            y2 = y1 + int(rollover)
+        first = datetime(y1, m1, d1, tzinfo=legacy.TZ)
+        second = datetime(y2, m2, d2, tzinfo=legacy.TZ)
+        if second < first:
+            return None, None
+        return first, second
+    except ValueError:
+        # Malformed calendar dates are not valid event candidates.
+        return None, None
 
 
 def reinterpret_jsonld_times_as_local_wall_clock(event: dict):

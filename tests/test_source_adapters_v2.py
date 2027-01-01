@@ -1,6 +1,8 @@
 import pathlib
 import sys
 import unittest
+from datetime import datetime
+from unittest.mock import patch
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -72,6 +74,43 @@ class SourceAdaptersV2Tests(unittest.TestCase):
         self.assertEqual(rows[0]["name"], "Tangipahoa Parish Fair")
         self.assertEqual(rows[0]["startDate"], "2026-09-30")
         self.assertEqual(rows[0]["endDate"], "2026-10-04")
+
+    def test_shared_year_ranges_ignore_current_year(self):
+        cases = (
+            ("September 30 – October 4, 2026", "2026-09-30", "2026-10-04"),
+            ("September 30, 2026 – October 4", "2026-09-30", "2026-10-04"),
+            ("30 September – 4 October 2026", "2026-09-30", "2026-10-04"),
+            ("30 September 2026 – 4 October", "2026-09-30", "2026-10-04"),
+            ("Dec 31 – Jan 1, 2027", "2026-12-31", "2027-01-01"),
+            ("Dec 31, 2026 – Jan 1", "2026-12-31", "2027-01-01"),
+            ("31 Dec – 1 Jan 2027", "2026-12-31", "2027-01-01"),
+            ("31 Dec 2026 – 1 Jan", "2026-12-31", "2027-01-01"),
+            ("Dec 31, 2026 – Jan 1, 2027", "2026-12-31", "2027-01-01"),
+        )
+        for year in (2026, 2027):
+            with patch.object(v2.legacy, "now_local", return_value=datetime(year, 1, 1, tzinfo=v2.legacy.TZ)):
+                for text, expected_start, expected_end in cases:
+                    with self.subTest(year=year, text=text):
+                        start, end = v2.parse_date_range(text)
+                        self.assertEqual((start.date().isoformat() if start else None,
+                                          end.date().isoformat() if end else None),
+                                         (expected_start, expected_end))
+
+    def test_invalid_ranges_are_not_reinterpreted(self):
+        for text in ("Dec 31, 2027 – Jan 1, 2027", "October 4 – September 30, 2026",
+                     "4 October – 30 September 2026", "February 30 – March 1, 2027"):
+            with self.subTest(text=text):
+                self.assertEqual(v2.parse_date_range(text), (None, None))
+
+    def test_yearless_and_single_dates_retain_clock_default(self):
+        with patch.object(v2.legacy, "now_local", return_value=datetime(2027, 1, 1, tzinfo=v2.legacy.TZ)):
+            for text in ("Jan 6", "6 Jan", "Fri 06 Jan | 5:00pm"):
+                with self.subTest(text=text):
+                    start, end = v2.parse_date_range(text)
+                    self.assertEqual(start.date().isoformat(), "2027-01-06")
+                    self.assertIsNone(end)
+            start, end = v2.parse_date_range("Jan 6 – Jan 8")
+            self.assertEqual((start.date().isoformat(), end.date().isoformat()), ("2027-01-06", "2027-01-08"))
 
     def test_mardi_gras_schedule_parser(self):
         html = """
