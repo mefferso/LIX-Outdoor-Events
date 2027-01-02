@@ -569,5 +569,25 @@
     "longitude": -91.1869659,
     "display_name": "Baton Rouge, East Baton Rouge Parish, Louisiana, United States"
   },
-  "various locations": null
+  "various locations": null,
+  "7850 w. main street, houma, la 70360": {
+    "latitude": 29.6212355,
+    "longitude": -90.7492073,
+    "display_name": "West Main Street, Bayou Cane, Houma, Terrebonne Parish, Louisiana, 70360, United States"
+  },
+  "covington, la": {
+    "latitude": 30.4753525,
+    "longitude": -90.1010474,
+    "display_name": "Covington, Saint Tammany Parish, Louisiana, United States"
+  },
+  "mandeville, la": {
+    "latitude": 30.3582305,
+    "longitude": -90.0657477,
+    "display_name": "Mandeville, Saint Tammany Parish, Louisiana, United States"
+  },
+  "301 blaize ave bay st louis, mississippi": {
+    "latitude": 30.3076791,
+    "longitude": -89.3360476,
+    "display_name": "Bay Saint Louis Community Hall, 301, Blaize Avenue, Bay St. Louis, Hancock County, Mississippi, 39520, United States"
+  }
 }
